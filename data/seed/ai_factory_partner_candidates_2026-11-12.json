@@ -1,0 +1,1320 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-12",
+  "purpose": "Jeremy / Astraforge prospect research seed, distinct from François and Jonathan employment whitelists",
+  "source_documents": [
+    "concurrents_ai_factory_unifie_top65.json",
+    "5 generated paste batches dated 2026-11-12"
+  ],
+  "source_repository": "https://github.com/achard-arnaud/Candidatures-nice/blob/main/job-alerts/personas/francois/ai-factory-paris-filter-2026-11-12.json",
+  "source_warning": "Names, location and business descriptions are unverified user-supplied assertions; some brands/subsidiaries overlap and Balyo/Axionable is an ambiguous combined label.",
+  "total_raw_company_labels": 76,
+  "previous_top65": 65,
+  "batch_unique_additions": 11,
+  "paris_employment_exclusions": 7,
+  "employment_geography_applies_to_astraforge": false,
+  "offer_snapshot": "OFFER-AF-01 / 2026-09-14.v0.3",
+  "icp_pipeline": [
+    "network-contact-intake (no person records imported)",
+    "enterprise-icb-mapping (pending)",
+    "network-account-screening (no network access scored)",
+    "enterprise-demand-intelligence (pending)",
+    "product-icp-intelligence (reuse existing offer snapshot)",
+    "opportunity-fit-matching (blocked until demand evidence and hard-gate review)",
+    "person-opportunity-targeting (not started)"
+  ],
+  "companies": [
+    {
+      "rank": 1,
+      "organization": "Umanis (CGI)",
+      "source": "previous_top65",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 4,
+      "organization": "Artefact",
+      "source": "previous_top65",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 5,
+      "organization": "Niji",
+      "source": "previous_top65",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 6,
+      "organization": "Publicis Sapient",
+      "source": "previous_top65",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 14,
+      "organization": "BCG X",
+      "source": "previous_top65",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 15,
+      "organization": "Ekimetrics",
+      "source": "previous_top65",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 16,
+      "organization": "Fabernovel (EY Fabernovel)",
+      "source": "previous_top65",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 18,
+      "organization": "QuantumBlack (McKinsey & Company)",
+      "source": "previous_top65",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 22,
+      "organization": "Quantmetry (Capgemini Invent)",
+      "source": "previous_top65",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 2,
+      "organization": "Business & Decision (Orange Business)",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 3,
+      "organization": "Smile",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 7,
+      "organization": "Klee Group",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 8,
+      "organization": "Sfeir",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 9,
+      "organization": "OCTO Technology",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 10,
+      "organization": "Ippon Technologies",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 11,
+      "organization": "Zenika",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 12,
+      "organization": "Theodo Data & AI (ex-Sicara)",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 13,
+      "organization": "Shift Technology",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 17,
+      "organization": "Converteo",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 19,
+      "organization": "Eleven Strategy",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 20,
+      "organization": "MeltOne Advisory",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 21,
+      "organization": "Openvalue",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 23,
+      "organization": "Saegus",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 24,
+      "organization": "Diametral (ex-LittleBigCode)",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 25,
+      "organization": "Galadrim",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 26,
+      "organization": "Kynapse",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 27,
+      "organization": "Twelve Consulting",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 28,
+      "organization": "Dataroots",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 29,
+      "organization": "Eleven Labs",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 30,
+      "organization": "Axionable",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 31,
+      "organization": "HI Group",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 32,
+      "organization": "Prime Analytics",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 33,
+      "organization": "La Javaness",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 34,
+      "organization": "Illuin Technology",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 35,
+      "organization": "Probayes",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 36,
+      "organization": "Mister IA",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 37,
+      "organization": "Bomzai",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 38,
+      "organization": "Craft AI",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 39,
+      "organization": "TALKR.ai",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 40,
+      "organization": "AI Partners",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 41,
+      "organization": "JUWA",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 42,
+      "organization": "Kreante",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 43,
+      "organization": "Datakeen",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 44,
+      "organization": "Kantify",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "excluded_from_paris_job_watch",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 45,
+      "organization": "Koïno",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 46,
+      "organization": "SocIAty (Groupe Ceetadel)",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 47,
+      "organization": "Uclic (Pôle IA & Dev)",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 48,
+      "organization": "Lonestone",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "excluded_from_paris_job_watch",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 49,
+      "organization": "L'Agence LLM",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 50,
+      "organization": "AI Sisters",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 51,
+      "organization": "Maippen",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "excluded_from_paris_job_watch",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 52,
+      "organization": "We Call Shotgun",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 53,
+      "organization": "IA Agency",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 54,
+      "organization": "The AI Project",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 55,
+      "organization": "Serenzia",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 56,
+      "organization": "Kalaia (Kalamon Consulting)",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 57,
+      "organization": "Kayro",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 58,
+      "organization": "Mookay",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "excluded_from_paris_job_watch",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 59,
+      "organization": "Omicron AI Labs",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 60,
+      "organization": "Jaikin",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "excluded_from_paris_job_watch",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 61,
+      "organization": "MIRIA",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 62,
+      "organization": "White Wood Tech",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "excluded_from_paris_job_watch",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 63,
+      "organization": "Callimac",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "excluded_from_paris_job_watch",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 64,
+      "organization": "AY Automate",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 65,
+      "organization": "IA4OPS",
+      "source": "previous_top65",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 66,
+      "organization": "Onepoint",
+      "source": "batches_1_to_5",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 67,
+      "organization": "Sia Partners (Heka.ai)",
+      "source": "batches_1_to_5",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 68,
+      "organization": "Mantu (Practice Data & IA / Amaris Consulting)",
+      "source": "batches_1_to_5",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 69,
+      "organization": "Scalian",
+      "source": "batches_1_to_5",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 70,
+      "organization": "Infotel",
+      "source": "batches_1_to_5",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 71,
+      "organization": "CBTW (Collaboration Betters The World / ex-Positive Thinking Company)",
+      "source": "batches_1_to_5",
+      "link_type": "separate_company_candidate",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 72,
+      "organization": "Talan",
+      "source": "batches_1_to_5",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 73,
+      "organization": "Balyo / Axionable",
+      "source": "batches_1_to_5",
+      "link_type": "ambiguous_source_label_requires_resolution",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 74,
+      "organization": "Wavestone",
+      "source": "batches_1_to_5",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 75,
+      "organization": "Accenture France",
+      "source": "batches_1_to_5",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    },
+    {
+      "rank": 76,
+      "organization": "Devoteam",
+      "source": "batches_1_to_5",
+      "link_type": "existing_parent_alias",
+      "location_disposition": "paris_idf_presence_claimed_in_user_sources",
+      "location_evidence_status": "USER_ATTACHMENT_NOT_INDEPENDENTLY_VERIFIED",
+      "product_icp_decision": "NOT_ASSESSED",
+      "research_status": "SEED_ONLY",
+      "commercial_role_hypothesis": "potential_integrator_or_channel_partner_not_confirmed_buyer",
+      "qualification_blockers": [
+        "enterprise_demand_profile_missing",
+        "workflow_and_terrain_owner_unknown",
+        "technical_access_and_security_unknown",
+        "baseline_and_pilot_unknown"
+      ]
+    }
+  ]
+}
