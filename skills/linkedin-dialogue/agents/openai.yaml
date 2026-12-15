@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn — Traiter le dernier tour ou une relance"
+  short_description: "Traiter le dernier tour ou une relance sans envoi automatique"
+  default_prompt: "Utilise $linkedin-dialogue pour un échange réel ou une demande explicite de reprise après silence. Vérifie les limites et motive la décision."

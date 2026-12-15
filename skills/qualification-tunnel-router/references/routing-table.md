@@ -42,3 +42,13 @@ Stop and name the missing artifact when:
 - the enterprise profile contains product recommendations;
 - a product snapshot contains account-specific claims;
 - a selected match has a failed blocking gate.
+
+## LinkedIn — supplied material only
+
+| Owner | Entrée | Exclusion | Cas positif | Limite |
+|---|---|---|---|---|
+| linkedin-triage | un fil ou un lot de commentaires reçus à prioriser | Rédiger une réponse | « Merci » → clore. « Nous retraitons les réponses à la main » → clarifier fréquence et coût. | Un post sans interaction → première contribution sur demande, jamais inbound. |
+| linkedin-reply | un post fourni et une demande de premier commentaire | Poursuivre une conversation existante | Un post sur les délais → proposer de mesurer le temps de reprise. | Une réponse reçue → linkedin-dialogue. |
+| linkedin-dialogue | un échange réel ou une demande explicite de reprise après silence | Classer un lot de fils | « Comment mesurer ? » → proposer un indicateur et sa limite. | « Pas intéressé » → clôture sans relance. |
+| linkedin-resource | une demande explicite de documentation ou une assertion à valider | Établir le fit à partir du fil | Demande de guide → une référence vérifiée avec le passage utile. | Catalogue draft ou droit inconnu → aucun lien commercial ni promesse. |
+| linkedin-review | deux variantes non publiées destinées au même fil | Créer les commentaires initiaux | Deux formulations exactes → préférer une question facultative à deux injonctions. | Deux promesses sans source → rejeter les deux. |

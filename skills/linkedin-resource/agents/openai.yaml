@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn — Vérifier une ressource ou un pont vers une offre"
+  short_description: "Vérifier une ressource ou un pont vers une offre sans envoi automatique"
+  default_prompt: "Utilise $linkedin-resource pour une demande explicite de documentation ou une assertion à valider. Vérifie les limites et motive la décision."
