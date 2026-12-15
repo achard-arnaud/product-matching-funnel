@@ -1,5 +1,7 @@
 # LinkedIn Integration Architecture — target state
 
+> Complément du 16 décembre 2026 — [ADR-012](ADR-012-funnel.md). Le triage sur contenu fourni est indépendant du connecteur différé. Les six contrôles sont testés hors production. Le raccordement serveur et la journalisation restent à réaliser (#95, #98).
+
 **Status:** Design accepted; runtime deferred
 **Date:** 2026-07-23
 

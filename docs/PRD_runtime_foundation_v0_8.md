@@ -1,5 +1,7 @@
 # PRD — Runtime foundation v0.8
 
+> Complément du 16 décembre 2026 — [ADR-012](ADR-012-funnel.md). Le triage sur contenu fourni est indépendant du connecteur différé. Les six contrôles sont testés hors production. Le raccordement serveur et la journalisation restent à réaliser (#95, #98).
+
 ## 1. Objectif
 
 Faire évoluer le control plane v0.7, actuellement local et mono-root, vers un runtime interne multi-utilisateur sûr et exploitable, sans créer prématurément une plateforme SaaS.
