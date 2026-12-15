@@ -1,9 +1,9 @@
 schema_version: "0.2"
-catalog_version: "2026-08-07.v0.3"
+catalog_version: "2026-12-15.v0.4"
 offers:
   - offer_id: OFFER-LD-01
     file: OFFER-LD-01_learning-adoption.yaml
-    name: Learning, Adoption & Train-the-Trainer
+    name: Tsaïa — Formations IA et transformation du travail
     status: draft
   - offer_id: OFFER-PM-01
     file: OFFER-PM-01_project-governance.yaml
