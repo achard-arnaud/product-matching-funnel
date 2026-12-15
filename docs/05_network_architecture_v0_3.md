@@ -1,5 +1,7 @@
 # Architecture du projet — Réseau, qualification et matching v0.3
 
+> Complément du 16 décembre 2026 — [ADR-012](ADR-012-funnel.md). Le triage sur contenu fourni est indépendant du connecteur différé. Les six contrôles sont testés hors production. Le raccordement serveur et la journalisation restent à réaliser (#95, #98).
+
 ## Finalité
 
 Transformer un réseau privé de personnes en un système traçable de qualification commerciale : identifier les entreprises, prioriser la recherche, établir leur demande réelle, la comparer aux offres, sélectionner les contacts pertinents, préparer une approche vérifiable et consolider les apprentissages par secteur.

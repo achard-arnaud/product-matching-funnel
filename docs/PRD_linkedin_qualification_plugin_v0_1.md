@@ -1,5 +1,7 @@
 # PRD — LinkedIn Qualification Plugin v0.1
 
+> Complément du 16 décembre 2026 — [ADR-012](ADR-012-funnel.md). Le triage sur contenu fourni est indépendant du connecteur différé. Les six contrôles sont testés hors production. Le raccordement serveur et la journalisation restent à réaliser (#95, #98).
+
 **Status:** Deferred design / not scheduled
 **Decision date:** 2026-07-23
 **Primary use case:** Validation de l’identité, de l’employeur et du rôle actuel de contacts déjà connus
