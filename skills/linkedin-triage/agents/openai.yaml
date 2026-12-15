@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn — Qualifier une sollicitation entrante"
+  short_description: "Qualifier une sollicitation entrante sans envoi automatique"
+  default_prompt: "Utilise $linkedin-triage pour un fil ou un lot de commentaires reçus à prioriser. Vérifie les limites et motive la décision."

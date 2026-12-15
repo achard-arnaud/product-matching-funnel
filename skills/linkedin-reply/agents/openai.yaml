@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn — Préparer une première contribution"
+  short_description: "Préparer une première contribution sans envoi automatique"
+  default_prompt: "Utilise $linkedin-reply pour un post fourni et une demande de premier commentaire. Vérifie les limites et motive la décision."
