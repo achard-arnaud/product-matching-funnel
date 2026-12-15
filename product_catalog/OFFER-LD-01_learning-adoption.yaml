@@ -1,14 +1,14 @@
 schema_version: "0.2"
 offer:
   offer_id: OFFER-LD-01
-  name: Learning, Adoption & Train-the-Trainer
-  profile_version: "2026-08-07.v0.3"
+  name: Tsaïa — Formations IA et transformation du travail
+  profile_version: "2026-12-15.v0.4"
   owner: "Sarah Achard / Isabelle Roche"
   status: draft
   category: human-capability-and-adoption
   positioning:
-    one_liner: Build the role-based AI capabilities, judgment, safe practices, internal transmission and human conditions required for useful and sustainable adoption.
-    commercial_entry_point: A diagnosed capability, adoption or work-transformation gap for which learning or human support is an appropriate response.
+    one_liner: Tsaïa forme les professionnels à exercer leur activité avec l’IA, les équipes à transformer le travail et les directions à gouverner les usages.
+    commercial_entry_point: Partir d’une situation de travail et du public concerné. Si le besoin reste à préciser, proposer MA-IA ou une masterclass avant de choisir une formation.
   principles:
     - Training is a possible consequence of diagnosis, not the default answer to every weakness.
     - Individual capability, human posture, organizational maturity, risk and commercial qualification remain separate constructs.
@@ -34,6 +34,519 @@ offer:
       - Prefer observable work decisions, practices and outputs to self-declared enthusiasm or jargon knowledge.
       - Keep capability progression separate from human posture and commercial lead temperature.
   offer_architecture:
+    catalog:
+      brand: Tsaïa
+      site: https://tsaia-travail-et-competences.achard-arnaud.chatgpt.site/
+      source: Sites v9 · 759ecb9 · 15 décembre 2026. Libellés, publics et liens issus du site. Sources pédagogiques par référence
+        dans la Bibliothèque.
+      link_policy: Les liens indiquent des pistes de poursuite proposées sur chaque page, sans imposer de prérequis.
+      courses:
+        F01:
+          name: Choisir l’IA à bon escient
+          family: Exercer son activité avec l’IA
+          audience: Des équipes opérationnelles à la direction. Niveau débutant à intermédiaire.
+          need: Quelle part de votre travail pouvez-vous confier à l’IA, et qui vérifie le résultat ?
+          approach: Sur une tâche de votre semaine, comparez le temps gagné au travail de vérification encore nécessaire.
+          hours: 14
+          schedule: 14 h en 2 jours
+          format: Salle ou à distance
+          price: 800 € HT par personne pour les deux jours, tarif inter indicatif.
+          prerequisites: Savoir utiliser un ordinateur et Internet. Venir avec son ordinateur portable.
+          objectives:
+          - Distinguer ce qui relève d’une règle, de l’IA ou d’une personne
+          - Transformer une demande floue en résultat vérifiable
+          - Rédiger et tester une consigne donnée à l’IA
+          - Vérifier un résultat avant sa diffusion
+          - Mesurer le gain réel sur une tâche
+          - Défendre ou réviser une décision d’usage
+          related:
+          - F13
+          - M1
+          page: choisir-ia-a-bon-escient.html
+          library_source: Tsaia_F01_Fiche_formation(2).html
+        F03:
+          name: Intégrer l’IA dans un métier ou un processus
+          family: Transformer le travail et les capacités
+          audience: Experts métier, responsables de processus, chefs de projet, responsables produit et managers.
+          need: La réponse au client est prête en huit minutes. Combien de temps faut-il encore pour pouvoir l’envoyer ?
+          approach: Vous hésitez entre simplifier une étape et y introduire l’IA. Comparez les deux options sur les mêmes dossiers
+            avant d’étendre l’essai.
+          hours: 28
+          schedule: 28 h en 8 ateliers
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Un processus récurrent, un responsable métier disponible et l’autorisation d’observer le travail et de
+            tester un outil. Pour conduire le pilote, il faut aussi pouvoir mesurer ses effets.
+          objectives:
+          - Observer le travail réel
+          - Comparer les options avec et sans IA
+          - Répartir le travail et les contrôles
+          - Conduire un pilote autorisé
+          - Mesurer les effets nets
+          - Recommander la suite du pilote
+          related:
+          - F17
+          - M8
+          page: integrer-ia-metier-processus.html
+          library_source: Tsaia_F03.html
+        F04:
+          name: Manager le travail augmenté
+          family: Transformer le travail et les capacités
+          audience: Managers hiérarchiques, transversaux ou fonctionnels et responsables d’activité.
+          need: Le vendredi, tous les dossiers délicats finissent sur le bureau de la même personne. Que se passe-t-il quand elle
+            s’absente ?
+          approach: Les délais baissent et les relectures s’accumulent. Répartissez les contrôles et préservez les occasions d’apprendre
+            le métier.
+          hours: 28
+          schedule: 28 h en 8 ateliers
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Savoir cadrer une demande et vérifier une production de l’IA, quel que soit votre parcours antérieur.
+            Avoir accès à une équipe et pouvoir tester une règle ou la faire valider. Nous vérifions ces acquis et votre mandat
+            avant la session.
+          objectives:
+          - Diagnostiquer les changements
+          - Fixer le niveau d’autonomie
+          - Attribuer les responsabilités
+          - Dimensionner la supervision
+          - Préserver l’apprentissage du métier
+          - Conduire un échange de régulation
+          - Décider de la suite avec l’équipe
+          related:
+          - F05
+          page: manager-travail-augmente.html
+          library_source: Tsaia_F04.html
+        F05:
+          name: Concevoir les compétences et parcours à l’ère de l’IA
+          family: Transformer le travail et les capacités
+          audience: Équipes RH, responsables formation, ingénieurs pédagogiques et professionnels du développement des compétences.
+          need: « Il faut former tout le service. » Que regarder avant de construire le programme ?
+          approach: Une tâche a changé. Identifiez ce que chacun doit encore savoir faire seul, avec l’IA et avec l’appui d’un
+            collègue.
+          hours: 35
+          schedule: 35 h en 5 jours
+          format: En présentiel
+          price: Sur devis
+          prerequisites: Concevoir ou piloter un dispositif de développement des compétences. Apporter un ordinateur et des pièces
+            autorisées sur une population métier, ou utiliser le dossier Clairval.
+          objectives:
+          - Qualifier le besoin de compétences
+          - Décrire la maîtrise attendue par rôle
+          - Concevoir un parcours lié au travail
+          - Préserver les occasions d’apprendre
+          - Évaluer une performance en situation
+          - Actualiser le dispositif
+          - Conduire la concertation
+          related:
+          - F04
+          page: competences-parcours-ia.html
+          library_source: Tsaia_F05.html
+        F06:
+          name: Piloter l’IA au niveau dirigeant
+          family: Diriger et gouverner l’IA
+          audience: Dirigeants, membres de comités exécutifs ou de direction et responsables d’unités.
+          need: Vous avez les moyens de lancer deux projets. Vous n’avez qu’une équipe pour en contrôler les résultats. Que décidez-vous
+            ?
+          approach: Plusieurs initiatives mobilisent les mêmes experts. Fixez la priorité, dites ce qui attendra et précisez ce
+            que la direction garde sous sa responsabilité.
+          hours: 28
+          schedule: 28 h en 8 ateliers
+          format: 8 ateliers de 3 h 30
+          price: Sur devis
+          prerequisites: Disposer d’un mandat ou d’un dossier de direction, pouvoir consulter les analyses nécessaires et préciser
+            qui tranche.
+          objectives:
+          - Positionner l’IA dans la stratégie
+          - Arbitrer les investissements
+          - Répartir le pouvoir de décision
+          - Orienter l’organisation du travail
+          - Fixer les limites acceptables
+          - Préserver une option de repli
+          - Conduire une revue de direction
+          related:
+          - F08
+          page: piloter-ia-direction.html
+          library_source: Tsaia_F06.html
+        F07:
+          name: Installer un système de gouvernance opérationnel
+          family: Diriger et gouverner l’IA
+          audience: Responsables de gouvernance IA, métiers, risques, conformité, contrôle interne, juridique, données, sécurité
+            et responsables de systèmes IA.
+          need: Un courrier part au mauvais destinataire. Qui peut interrompre les envois ce matin et autoriser leur reprise demain
+            ?
+          approach: Une règle existe. Mettez-la à l’épreuve d’une absence, d’un incident ou d’un changement de fournisseur pour
+            vérifier qui peut agir.
+          hours: 28
+          schedule: 28 h en 4 jours
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Connaître les risques de l’IA, disposer d’un cas à examiner, d’un mandat identifié et d’un accès aux
+            pièces et aux experts utiles.
+          objectives:
+          - Délimiter le système
+          - Classer l’usage selon son contexte
+          - Appliquer la politique d’usage
+          - Attribuer les contrôles
+          - Statuer sur une autorisation
+          - Tester la supervision humaine
+          - Calculer la charge de supervision
+          - Traiter un incident
+          - Rendre la décision vérifiable
+          - Réexaminer une autorisation
+          related:
+          - F10
+          - M5
+          page: gouvernance-operationnelle-ia.html
+          library_source: Tsaia_F07.html
+        F08:
+          name: Piloter le portefeuille et la valeur nette
+          family: Diriger et gouverner l’IA
+          audience: Responsables de portefeuille et de programme IA, équipes stratégie, projets, innovation, métiers, achats et
+            finance.
+          need: Quel projet continueriez-vous à financer si son meilleur chiffre disparaissait du dossier ?
+          approach: Tous les projets annoncent des gains. Comparez leurs résultats après déduction des coûts et des reprises pour
+            décider où affecter les moyens.
+          hours: 28
+          schedule: 28 h en 4 phases
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Connaître les bases de l’IA et de la gestion de projet. Avoir accès à 5 à 10 initiatives ou travailler
+            sur le portefeuille fictif NovaCare.
+          objectives:
+          - Consolider le portefeuille
+          - Comparer les priorités
+          - Établir une référence de mesure
+          - Calculer la valeur nette
+          - Tester un changement d’échelle
+          - Décider du sort d’une initiative
+          - Réallouer des ressources limitées
+          related:
+          - F06
+          - M7
+          page: portefeuille-valeur-nette.html
+          library_source: Tsaia_F08.html
+        F09:
+          name: Préparer et industrialiser les fondations techniques
+          family: Diriger et gouverner l’IA
+          audience: Architectes, ingénieurs données et IA, équipes plateformes et exploitation, responsables techniques de produits
+            IA.
+          need: La personne qui a conçu le système est absente. Qui sait quelle version fonctionne et comment revenir à un état
+            fiable ?
+          approach: Une autre équipe doit reprendre le service. Donnez-lui les moyens d’identifier la version active, de tester
+            un changement et de réagir à une panne.
+          hours: 35
+          schedule: 35 h en 5 jours
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Des bases en architecture, données et exploitation. Un ordinateur et un système documenté, des extraits
+            autorisés ou une simulation fidèle.
+          objectives:
+          - Qualifier les données par usage
+          - Rendre le système reconstructible
+          - Choisir les tests après un changement
+          - Passer d’un signal au diagnostic
+          - Éprouver le mode de secours
+          - Préparer la sortie d’une dépendance
+          related:
+          - F11
+          - M6
+          page: fondations-techniques-ia.html
+          library_source: Tsaia_F09.html
+        F10:
+          name: Sécuriser la chaîne agentique
+          family: Transformer le travail et les capacités
+          audience: Professionnels de la cybersécurité, de l’architecture, de l’ingénierie IA, des plateformes et de l’exploitation.
+          need: L’agent a proposé une action sensible. Qui peut prouver qu’il n’a pas pu l’exécuter seul ?
+          approach: Un agent peut lire, transmettre ou agir dans plusieurs outils. Vérifiez que ses autorisations restent limitées
+            à la mission confiée.
+          hours: 42
+          schedule: 42 h en 6 jours
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Maîtriser les bases de la sécurité applicative, des identités et des droits d’accès. Savoir lire un journal
+            d’événements et comprendre les échanges entre applications.
+          objectives:
+          - Repérer les risques propres au système
+          - Limiter les délégations
+          - Préserver l’intégrité du contexte
+          - Vérifier les contrôles d’action
+          - Qualifier un incident
+          - Organiser la continuité et la reprise
+          - Examiner une évolution avant sa mise en service
+          related:
+          - F07
+          - M5
+          page: securiser-chaine-agentique.html
+          library_source: Tsaia_F10_Audit_pedagogique.pdf
+        F11:
+          name: Construire la confiance et les options de repli
+          family: Transformer le travail et les capacités
+          audience: Responsables métier, produit ou service, directions IA, achats, risques, juridique, conformité, données et
+            architecture.
+          need: Vous avez prévu un second fournisseur. Que se passe-t-il si les deux dépendent de la même infrastructure ?
+          approach: Votre service dépend d’un fournisseur, d’un modèle ou d’une compétence rare. Vérifiez ce que vous pourrez
+            maintenir si cette ressource vous manque.
+          hours: 28
+          schedule: 28 h en 2 blocs de 14 h
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Comprendre le fonctionnement général d’un système d’IA. Choisir une dépendance importante et pouvoir
+            consulter les documents utiles ainsi que les spécialistes concernés.
+          objectives:
+          - Définir les conditions de confiance
+          - Examiner les garanties du fournisseur
+          - Cartographier les dépendances
+          - Estimer l’exposition
+          - Éprouver le repli
+          - Arbitrer et réexaminer
+          related:
+          - F09
+          - M6
+          page: confiance-solutions-repli.html
+          library_source: Tsaia_F11_Audit_pedagogique.pdf
+        F12:
+          name: Transformer la veille en capacité de décision
+          family: Diriger et gouverner l’IA
+          audience: Directions stratégie, innovation, transformation et prospective, responsables IA, risques et métiers préparant
+            une décision stratégique.
+          need: Quelle information vous ferait changer d’avis avant le prochain comité ?
+          approach: Une décision dépend d’une hypothèse fragile. Identifiez les signaux qui justifieraient de la revoir, avec
+            la bonne personne et au bon moment.
+          hours: 28
+          schedule: 28 h en 2 blocs de 14 h
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Une question réelle, un premier ensemble de sources et d’hypothèses, et la possibilité de consulter les
+            personnes qui portent la décision.
+          objectives:
+          - Cadrer une question de prospective
+          - Organiser une veille ciblée
+          - Construire trois scénarios
+          - Mettre la stratégie à l’épreuve
+          - Préparer des options
+          - Organiser la révision
+          related:
+          - F06
+          page: veille-et-decision.html
+          library_source: Tsaia_F12_Audit_pedagogique.pdf
+        F13:
+          name: Piloter le travail délégué à l’IA
+          family: Exercer son activité avec l’IA
+          audience: Professionnels de toutes fonctions qui délèguent déjà des missions à une IA.
+          need: L’agent propose d’envoyer un devis. L’avez-vous autorisé à contacter un fournisseur ?
+          approach: Fixez des limites à une mission en plusieurs étapes, contrôlez les décisions sensibles et préparez la reprise
+            en main.
+          hours: 28
+          schedule: 28 h en 10 séquences
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Comprendre les bases de l’IA, choisir une mission réelle et disposer d’un outil autorisé et d’un responsable
+            qui valide le périmètre.
+          objectives:
+          - Formuler le mandat d’une mission
+          - Doser l’autonomie à chaque étape
+          - Préparer le contexte et les accès
+          - Superviser et traiter une exception
+          - Évaluer le résultat livré
+          - Améliorer la délégation
+          related:
+          - F04
+          - M3
+          page: piloter-travail-delegue-ia.html
+          library_source: Tsaia_F13_Audit_pedagogique.pdf
+        F14:
+          name: Construire des analyses professionnelles fiables avec l’IA
+          family: Exercer son activité avec l’IA
+          audience: Analystes, consultants, juristes et professionnels qui préparent des études ou des recommandations. Niveau
+            métier intermédiaire à confirmé.
+          need: Deux études disent la même chose. Disposez-vous de deux preuves ?
+          approach: Remontez aux sources, confrontez les contradictions et exposez clairement les limites de vos conclusions.
+          hours: 28
+          schedule: 28 h en direct
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Une question réelle et des outils de recherche et d’IA autorisés. Aucune expertise technique de l’IA
+            requise.
+          objectives:
+          - Cadrer une question d’analyse et la preuve attendue
+          - Constituer un corpus de sources qualifiées
+          - Relier chaque affirmation à sa preuve exacte
+          - Traiter des preuves qui se contredisent
+          - Construire un raisonnement qui résiste à la critique
+          - Restituer et tenir à jour une analyse traçable
+          related:
+          - F15
+          - M1
+          page: analyses-professionnelles-fiables.html
+          library_source: Tsaia_F14_Audit_pedagogique.pdf
+        F15:
+          name: Arbitrer une décision professionnelle avec l’IA
+          family: Exercer son activité avec l’IA
+          audience: Professionnels qui décident à partir d’un score ou d’une recommandation IA.
+          need: L’outil recommande d’intervenir. Que décideriez-vous sans avoir vu son score ?
+          approach: Éprouvez la portée d’un score ou d’une recommandation avant de trancher et de justifier votre décision.
+          hours: 28
+          schedule: 28 h en présentiel
+          format: En présentiel
+          price: Sur devis, tarif inter par personne à confirmer.
+          prerequisites: Expérience métier confirmée. L’expérience de l’IA peut varier. Choisir une décision à examiner.
+          objectives:
+          - Cadrer une décision avant de lire la réponse de l’IA
+          - Interpréter la contribution de l’IA à sa juste portée
+          - Confronter l’IA à des éléments indépendants
+          - Arbitrer un désaccord entre l’humain et l’IA
+          - Prendre et justifier la décision
+          - Ajuster l’usage de l’IA à partir des résultats
+          related:
+          - F14
+          page: arbitrer-decision-ia.html
+          library_source: Tsaia_F15_Audit_pedagogique.pdf
+        F16:
+          name: Concevoir une expérience produit ou service augmentée par l’IA
+          family: Transformer le travail et les capacités
+          audience: Responsables produit ou service, designers, équipes innovation, Product Managers, Product Owners et experts
+            métier.
+          need: Le client obtient une réponse en quelques secondes. Peut-il maintenant résoudre son problème ?
+          approach: Vous envisagez d’ajouter une fonction IA. Observez ce qu’elle change pour la personne qui doit mener sa démarche
+            à terme.
+          hours: 35
+          schedule: 35 h de formation
+          format: Salle ou à distance
+          price: Sur devis
+          prerequisites: Un problème réel, un accès aux utilisateurs ou à leurs représentants, des traces autorisées et un moyen
+            de tester un prototype. Un interlocuteur technique doit pouvoir être sollicité.
+          objectives:
+          - Établir le problème utilisateur
+          - Préciser la valeur attendue
+          - Concevoir les interactions
+          - Spécifier les comportements à tester
+          - Expérimenter et décider du lancement
+          - Faire évoluer le service
+          related:
+          - F03
+          page: experience-produit-service-ia.html
+          library_source: Tsaia_F16_Audit_pedagogique.pdf
+        F17:
+          name: Déployer et ancrer une transformation intégrant l’IA
+          family: Transformer le travail et les capacités
+          audience: Responsables de transformation, de programme IA et de conduite du changement, managers métier chargés de plusieurs
+            équipes.
+          need: Le siège est convaincu. En agence, il manque un équipement. Dans un autre pays, la consigne est inutilisable.
+            Par où commencer ?
+          approach: Le pilote est concluant. Adaptez-le à des situations de travail différentes et vérifiez que les équipes peuvent
+            poursuivre après le départ du projet.
+          hours: 42
+          schedule: 42 h sur 10 à 14 semaines
+          format: Deux vagues au moins
+          price: 2 400 € HT par personne, tarif inter indicatif incluant les deux revues de suivi. À confirmer sur devis.
+          prerequisites: Un pilote probant, une décision d’extension, un commanditaire qui autorise deux vagues, des moyens de
+            mesure et un futur responsable opérationnel identifié.
+          objectives:
+          - Réexaminer les résultats du pilote
+          - Distinguer les populations
+          - Préparer les vagues
+          - Préparer les équipes
+          - Traiter une difficulté
+          - Mesurer l’évolution des pratiques
+          - Calculer les bénéfices nets
+          - Transmettre le pilotage
+          related:
+          - F03
+          page: deployer-transformation-ia.html
+          library_source: Tsaia_F17_Audit_pedagogique.pdf
+      masterclass_format: Gratuit · 40 min de pratique et 20 min de questions. Dates à confirmer.
+      masterclasses:
+        M1:
+          name: 'Workslop et vérification : éviter que l’IA ne fasse perdre du temps à votre équipe'
+          audience: Équipes, chefs de projet et managers
+          situation: Une synthèse impeccable arrive à 17 h, mais trois collègues doivent en vérifier les chiffres.
+          outcome: Repérer les erreurs plausibles d’un document produit avec l’IA avant de le diffuser.
+          takeaway: Une grille de contrôle rapide avant diffusion d’un livrable assisté par IA.
+          related:
+          - F01
+          - F14
+          other_pages: []
+          page: masterclass-verification.html
+        M2:
+          name: 'Compétence ou dépendance : former et utiliser l’IA sans affaiblir les savoir-faire'
+          audience: RH, formation, tuteurs et équipes
+          situation: Un débutant obtient une bonne réponse grâce à l’assistant, mais saura-t-il traiter le dossier suivant si
+            l’outil se trompe ?
+          outcome: Distinguer la performance assistée par l’outil de la compétence réellement acquise par la personne.
+          takeaway: Un protocole d’observation pour vérifier la maîtrise du geste au poste de travail.
+          related:
+          - F05
+          other_pages:
+          - rh-formation.html
+          page: masterclass-competences.html
+        M3:
+          name: 'Travailler avec l’IA : clarifier qui fait quoi, qui vérifie et qui décide'
+          audience: Managers, chefs de projet et équipes
+          situation: Un livrable est prêt, la personne qui le valide est absente et le client attend. Qui peut décider ?
+          outcome: Clarifier qui valide un livrable et qui peut prendre le relais sans ralentir le travail quotidien.
+          takeaway: Une matrice RACI intégrant l’IA et une règle de suppléance en cas d’absence.
+          related:
+          - F04
+          other_pages:
+          - managers.html
+          page: masterclass-responsabilites.html
+        M4:
+          name: 'Adoption et identité métier : intégrer un outil sans déposséder les experts'
+          audience: Managers, RH et référents métiers
+          situation: Quand l’outil absorbe les tâches simples, les personnes qui formaient les nouveaux perdent leur rôle de transmission.
+          outcome: Comprendre ce qui freine l’adoption d’un outil et redonner aux experts un rôle dans la transmission du métier.
+          takeaway: Une trame d’entretien pour comprendre ce que l’outil change dans le métier et redonner une place à l’expérience.
+          related:
+          - F17
+          other_pages:
+          - transformer.html
+          page: masterclass-identite.html
+        M5:
+          name: 'Usages non encadrés et confidentialité : poser des règles claires sans bloquer le terrain'
+          audience: Référents métiers, DSI, RH et équipes
+          situation: Des collègues utilisent déjà des outils non référencés pour gagner du temps, au risque d’exposer des données
+            sensibles.
+          outcome: Donner à votre équipe des repères simples pour traiter les demandes et protéger les informations sensibles.
+          takeaway: Une trame d’échange et une règle d’usage simple à partager dans votre service.
+          related:
+          - F07
+          other_pages:
+          - diagnostic.html
+          page: masterclass-usages-informels.html
+        M6:
+          name: 'Souveraineté, AI Act et continuité : 4 arbitrages avant d’engager l’entreprise'
+          audience: Dirigeants, Comex, achats et DSI
+          situation: 'Une offre promet un service souverain : quelles questions poser et quelles pièces demander avant de s’engager ?'
+          outcome: Structurer les points de vigilance réglementaires, techniques et contractuels avant de valider un prestataire.
+          takeaway: Une liste de quatre arbitrages et des justificatifs à demander au prestataire.
+          related:
+          - F06
+          - F11
+          other_pages: []
+          page: masterclass-souverainete.html
+        M7:
+          name: 'Empreinte environnementale et achats : lire au-delà des promesses fournisseurs'
+          audience: Dirigeants, achats, RSE et chefs de projet
+          situation: 'Deux prestataires affichent des résultats environnementaux incomparables : sur quoi faire porter la discussion ?'
+          outcome: Éviter les comparaisons biaisées et poser des questions précises sur le périmètre réel des services numériques
+            ou IA.
+          takeaway: Une grille de comparaison des périmètres et un modèle de demande de clarification.
+          related:
+          - F08
+          other_pages:
+          - dirigeants.html
+          page: masterclass-achats-responsables.html
+        M8:
+          name: 'Valeur réelle ou AI washing : évaluer l’intérêt d’un projet IA avant de se lancer'
+          audience: Chefs de projet, dirigeants PME/ETI
+          situation: Comment distinguer un vrai gain opérationnel d’une promesse fournisseur, en intégrant le temps caché de vérification ?
+          outcome: Évaluer le gain réel d’un projet en tenant compte du temps de vérification et d’adaptation.
+          takeaway: Une fiche pour comparer un projet IA à une simplification du processus.
+          related:
+          - F15
+          other_pages:
+          - diagnostic.html
+          page: masterclass-valeur.html
     diagnostic_inputs:
       - actual AI use and work situations
       - framing and choice of when to use or not use AI
@@ -88,7 +601,7 @@ offer:
       - manager, HR and L&D enablement
       - train-the-trainer and internal relay design
       - human-change and adoption support
-    evidence_status: Owner-supplied design scope; detailed curriculum validation and attributable external outcomes remain to formalize.
+    evidence_status: Programmes et audits pédagogiques internes. Les résultats en entreprise restent à documenter.
   hard_gates:
     - id: LD-GATE-01
       test: Target population, work situations and capability gap are identifiable
@@ -117,8 +630,8 @@ offer:
     evidence_grade: U1
   unknowns:
     - Owner-approved commercial packaging and final division of delivery responsibilities
-    - Validated role curricula and assessment instruments
+    - Validation finale des instruments d’évaluation par les responsables pédagogiques
     - Attributable external references and measured outcomes
-    - Pricing and delivery capacity
+    - Devis et capacité de réalisation à confirmer pour chaque demande
     - Formal validation protocol for capability measures
     - International localization and country-specific legal modules
