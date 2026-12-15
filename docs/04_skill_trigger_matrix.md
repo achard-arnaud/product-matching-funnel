@@ -35,3 +35,7 @@ Un titre comme « CTO » ou « Head of AI » ne déclenche jamais le product fit
 ## Collision screening × demande
 
 Un tier A indique une forte priorité de recherche depuis le réseau. Il ne prouve ni maturité, ni urgence, ni budget, ni demande.
+
+## LinkedIn — contenu fourni
+
+[Table des cinq propriétaires](../skills/qualification-tunnel-router/references/routing-table.md). Les jeux trigger_eval_linkedin-* sont des cas attendus, sans exécution implicite de modèle.

@@ -1,0 +1,82 @@
+[
+  {
+    "query": "LinkedIn — Classe les fils reçus",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Déduplique ces demandes",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Distingue intérêt et intention",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Trie ces commentaires entrants",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Quel fil mérite une clarification ?",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Classe ce merci sans écrire",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Qualifie ces refus de contact",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Priorise les questions reçues",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Isole le problème explicitement cité",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Identifie les signaux faibles sans répondre",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Prépare trois commentaires initiaux",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Propose un premier commentaire public",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Quel angle choisir pour intervenir sous ce post ?",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Réponds au dernier message",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Faut-il relancer après ce silence ?",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Prépare une clôture après ce refus",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Vérifie si ce guide est partageable",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Contrôle le droit de diffuser cette fiche",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Départage ces deux brouillons",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Compare ces deux réponses avant publication",
+    "should_trigger": false
+  }
+]

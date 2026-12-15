@@ -1,5 +1,13 @@
 # AI Maturity Diagnostic & Enterprise Intelligence v0.9
 
+## Parcours de qualification — 16 décembre 2026
+
+Le [catalogue L&D](product_catalog/OFFER-LD-01_learning-adoption.yaml) recense 16 formations et 8 masterclasses en statut draft. Cinq compétences LinkedIn traitent les contenus fournis sans activer de connecteur. Le [routeur](skills/qualification-tunnel-router/references/routing-table.md) distingue tri, première contribution, dialogue, ressource et revue.
+
+La référence [six étapes](docs/ADR-012-funnel.md) sépare réception, compte, demande, adéquation, cible et engagement. Elle fonctionne en test isolé. Le contrôle de production reste celui de l'application actuelle. Exécuter `python -m unittest discover -s tests -p test_funnel_gates.py` pour tester les transitions sans interface.
+
+[Audit et priorités](docs/AUDIT_funnel.md) · [PRD matching](docs/PRD_matching.md) · [PRD marketplace, réalisation différée](docs/PRD_marketplace.md)
+
 > **Supersession de navigation (ajouté 2026-09-17, post-Epic 12/13).** Les
 > sections « Control plane v0.6/v0.7 » ci-dessous (y compris le menu
 > `Demande · Offres · Qualification · Nudging · Suivi · Skills`) décrivent
