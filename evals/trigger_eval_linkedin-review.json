@@ -1,0 +1,82 @@
+[
+  {
+    "query": "LinkedIn — Départage ces deux brouillons",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Compare ces deux réponses avant publication",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Arbitre entre A et B pour le même fil",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Quelle des deux versions exerce le moins de pression ?",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Évalue ces deux variantes à l’aveugle",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Faut-il rejeter les deux brouillons ?",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Compare les preuves dans ces deux commentaires",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Choisis entre ces deux formulations privées",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Quelle réponse A ou B est la plus facile à comprendre ?",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Identifie la variable entre mes deux projets de réponse",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Classe les fils reçus",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Déduplique ces demandes",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Distingue intérêt et intention",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Prépare trois commentaires initiaux",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Propose un premier commentaire public",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Quel angle choisir pour intervenir sous ce post ?",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Réponds au dernier message",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Faut-il relancer après ce silence ?",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Vérifie si ce guide est partageable",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Contrôle le droit de diffuser cette fiche",
+    "should_trigger": false
+  }
+]
