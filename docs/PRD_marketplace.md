@@ -29,7 +29,7 @@ Chaque vue gère chargement, vide, accès refusé, conflit, erreur récupérable
 
 ## Audit de datamarketplace
 
-Référence statique achard-arnaud/datamarketplace à b4eb333696c8a386e3a453250dc6daeb7ae99d61. Le document architecture_sprint1.md décrit une charte bleue sous src/assets/styles. L'arbre observé expose assets/styles et des tokens cyan. index.html référence /index.css, absent de l'arbre inspecté. L'apparence effective n'est donc pas certifiée. Avant de porter une règle, relever le style calculé dans une version rendue et vérifier les droits de réutilisation.
+Référence statique achard-arnaud/datamarketplace à b4eb333696c8a386e3a453250dc6daeb7ae99d61. Le document architecture_sprint1.md décrit une charte bleue sous src/assets/styles. L'arbre observé expose assets/styles et des tokens cyan. index.html référence /index.css, présent au SHA cité. Il importe les quatre feuilles sous assets/styles. Les anciens tokens verts sous assets/tokens.css ont déjà été transposés dans le funnel (e622f7c). L'apparence effective n'est donc pas certifiée. Avant de porter une règle, relever le style calculé dans une version rendue et vérifier les droits de réutilisation.
 
 | Niveau | Source observée | Décision proposée |
 |---|---|---|
@@ -46,3 +46,18 @@ Référence statique achard-arnaud/datamarketplace à b4eb333696c8a386e3a453250d
 Revoir #73 (exploration visuelle) et #90 (CRUD et bibliothèque) contre E03–E10 et ADR-010 avant de choisir un composant. Aucun merge implicite. Lot #100 inventaire et preuve visuelle, #101 tranche entrée→demande, #102 comparaison, #103 engagement et patrimoine. Scénario économique alternatif : vitrine statique en lecture seule sur trois dossiers fictifs, sans accès RUN. Pour une démonstration de compétences, la vitrine peut suffire.
 
 GO conditionné à une démonstration complète, mesure réelle par scénario, budget approuvé et contrôle d'accès vérifié. Cibles proposées : zéro changement de décision selon le rendu, zéro fuite en G3, 100 % des blocages assortis d'un motif, aucune action dupliquée. Mesurer aussi temps pour comprendre un refus et capacité à citer la source après une reprise. Retour arrière par retrait de la projection et maintien du shell actuel.
+
+## Troisième exploration, cadrage #121
+
+Le [dossier historique](history.md) distingue les PR fermées sans fusion, le shell livré et les maquettes. Une migration du funnel vers React reste non établie. Ne pas reprendre les hypothèses passées comme contraintes du nouveau client. Qualifier les possibilités de Sites uniquement après décision #91.
+
+| Vue | Autorité proposée | Que doit pouvoir faire l'utilisateur ? | Test discriminant |
+|---|---|---|---|
+| Portefeuille et vacations | Dot et projections CRM | Voir budget, fenêtres, exclusions et dernière source lue. Reprendre après interruption. | Plafond atteint sans double consultation. |
+| Entrées et relais | Twenty, triage G1–G2 | Distinguer demande de support, prospect et relais. | Réponse utile sans nouvelle opportunité. |
+| Besoins et contradictions | Funnel G3 | Examiner origine et contradiction sans exposition produit. | Identité de la projection avec deux catalogues différents. |
+| Catalogue et comparaison | Funnel G4 | Comparer deux variantes et l'option sans offre. | Retirer F14 suspend sa décision, sans altérer la demande. |
+| Rôle et engagement | Twenty avec contrôles G5–G6 | Voir le prochain geste possible, ses prérequis, un brouillon ou la raison de s'abstenir. | Un refus reste prioritaire et un pilote n'apparaît pas comme signé. |
+| Retours et patrimoine | Lecture privée du moteur | Expliquer une décision à sa date et proposer une correction documentée. | Une transcription ne devient jamais un actif public. |
+
+Avant tout écran, vérifier si une vue native de Twenty répond au besoin. Réserver un client dédié aux actions que la [cartographie CRM](crm.md) ne couvre pas. Aucun développement d'interface dans ce sprint.

@@ -1,6 +1,6 @@
 # ADR-012 — Décider sans dépendre de la navigation
 
-16 décembre 2026 · référence exécutable isolée, raccordement proposé (#95). La règle d'exploitation existante prévaut tant que le pilote n'est pas accepté.
+16 décembre 2026 · service privé et prévalidation raccordés dans #112 et #122. Voir [ADR-013](ADR-013-orchestration.md) pour les responsabilités, les consommateurs et les limites.
 
 ## Décision et arbitrage
 
@@ -40,3 +40,11 @@ Sur incident ou revue humaine, extraire un écart expurgé → distinguer observ
 - Storytelling df648206ac276feab4f7541a2757b431a57d337f : docs/architecture/ADR-1001 à 1005 (routage, preuve, rendu séparé, contexte, promotion), ADR-1007 et references/s3-operations.md. docs/planning/S3-GREENYELLOW-INTEGRATION.md distingue recette privée et construction. Reprendre le test de source modifiée et la preuve unique pour deux vues. Ne pas importer les données ni prétendre avoir rejoué le cas privé.
 - Candidatures-nice f799ab77bd132d93e4ebb3646d0553d2c7093ce4 : workflow/LOOPBACK.md et LOOPBACK-INTERFACE.md. Déclenchement ciblé, empreintes et absence de promotion automatique. Ne pas transposer les données de candidature.
 - Limite : la carte décrit les rôles visés. Les règles documentaires seules ne garantissent pas l'isolation des appels directs. Voir #95 à #99.
+
+## État après le sprint #110
+
+Les passages ci-dessus documentent la décision initiale. La projection app/funnel_evidence.py et le journal app/funnel_journal.py ont depuis été livrés. Le point de raccordement app/funnel_run.py associe dossier, identité et paire dans un flux privé et peut traiter les retraits d'un graphe. Le graphe est reconstruit, les artefacts canoniques restent la source de vérité. Les contrôles d'identité, de consentement et de rôle sont des assertions de services de confiance. Ils ne doivent jamais être alimentés directement par un formulaire. Le code de reprise ne déclenche aucun envoi.
+
+Prévoir une revue pour les publications historiques sans empreinte de reçu. Ne pas fabriquer rétroactivement une validation. Les contrôles serveur vérifient les entrées, le service de revue exige toujours le rôle métier fit_reviewer. Le rôle technique d'administration ne vaut pas décision commerciale.
+
+[Rejouer les scénarios](RECETTE_sprint.md) · [limites et exigences](PRD_matching.md)
