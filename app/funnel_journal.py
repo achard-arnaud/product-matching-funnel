@@ -167,6 +167,14 @@ class FunnelJournal:
         with self._transaction() as db:
             return self._replay(self._rows(db))[0]
 
+    def matches_last_approval(self, digest):
+        checks = {"published": True, "hard_gates": True, "positive": True}
+        token = _hash([self._stream, _opaque(digest), checks])
+        for item in reversed(self.export()["rows"]):
+            if item["stage"] == "fit" and item["reason"] == "pass":
+                return item["digest"] == token
+        return False
+
     def export(self) -> dict:
         """Private backup only. Integrity hashes are not authentication."""
         with self._transaction() as db:

@@ -12,7 +12,7 @@ from typing import Any
 from fastapi import APIRouter, Body, Depends, HTTPException, status
 
 from app.authruntime.deps import RequestContext, require_workspace_access
-from app.fit_guard import verify_fit_inputs
+from app.fit_preflight import preflight as check_locked_inputs
 from app.fit_store import (
     FitAlreadyExists,
     FitConflict,
@@ -77,15 +77,11 @@ def create_v1_fit_router(root: Path) -> APIRouter:
     def preflight(workspace_id: str, fit_assessment_id: str,
                   _ctx: RequestContext = Depends(require_workspace_access())):
         try:
-            case, revision = get_fit(root, workspace_id, fit_assessment_id)
-            if case.get("workspace_id") != workspace_id:
-                raise HTTPException(404, "not found")
-            snap = verify_fit_inputs(root, case)
+            return check_locked_inputs(root, workspace_id, fit_assessment_id)
         except FitNotFound as exc:
             raise HTTPException(404, "not found") from exc
         except ValueError as exc:
             raise HTTPException(409, str(exc)) from exc
-        return {"version": revision, "product_snapshot_id": snap["snapshot_id"], "inputs_current": True}
 
     @router.post("/fit-assessments")
     def create_fit_route(

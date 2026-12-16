@@ -15,6 +15,7 @@ from math import isfinite
 from typing import Any, Sequence
 
 from app.event_journal import EventJournal
+from app.product_policy import compute_content_hash
 from app.fit_gates import GateResult, can_compute_score
 
 DECIDE_ROLE = "fit_reviewer"
@@ -112,14 +113,16 @@ def decide_fit(
     updated["verdict"] = verdict_record
     updated["updated_at"] = decided_at
 
+    basis = (assessment.get("input_lock") or {}).get("input_hash", "unlocked")
     journal = EventJournal(root)
     journal.append(
         "FitDecided",
         workspace_id=assessment["workspace_id"],
         actor_id=decided_by,
         object_ref=f"fit_assessment:{assessment['fit_assessment_id']}",
-        data={"fit_assessment_id": assessment["fit_assessment_id"], "verdict": verdict, "override": is_override},
-        idempotency_key=f"fit-decided:{assessment['fit_assessment_id']}",
+        data={"fit_assessment_id": assessment["fit_assessment_id"], "verdict": verdict, "override": is_override,
+              "decision_hash": compute_content_hash(verdict_record)},
+        idempotency_key=f"fit-decided:{assessment['workspace_id']}:{assessment['fit_assessment_id']}:{basis}:{verdict}",
     )
     return updated
 
