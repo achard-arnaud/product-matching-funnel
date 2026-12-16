@@ -1,5 +1,7 @@
 # Audit de convergence — 16 décembre 2026
 
+> État historique antérieur au sprint #110. Voir [les résultats actualisés](RECETTE_sprint.md) et [la synchronisation](SYNC_skills.md). Les 28 compétences disposent désormais de scénarios de déclenchement et d’une référence de décision.
+
 ## Décision
 
 Conserver la recherche aveugle et le routeur. Ajouter une file de réception distincte, sans transformer toute réaction en prospect. Six rôles logiques en essai, aucune nécessité démontrée de six processus permanents. Priorité au contrôle serveur et au rejet explicable avant tout travail de présentation.
