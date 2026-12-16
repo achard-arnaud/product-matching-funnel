@@ -1,4 +1,4 @@
 interface:
-  display_name: "Opportunity Fit Matching"
-  short_description: "Croise demande entreprise et profils produit"
-  default_prompt: "Use $opportunity-fit-matching to compare the qualified account profile with versioned product snapshots."
+  display_name: Offer fit assessment
+  short_description: Compare validated demand with versioned offers
+  default_prompt: Use $opportunity-fit-matching to test hard gates before rating alternatives.

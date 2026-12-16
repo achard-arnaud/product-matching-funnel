@@ -1,6 +1,10 @@
 ---
 name: enterprise-value-chain-causal-analysis
-description: Decompose one company use case into its surrounding operating/value chain and causal constraints using Porter-style activity mapping and Ishikawa categories, while preserving company evidence, unknowns and validation questions. Use when a known enterprise use case needs upstream/downstream workflow analysis, handoffs, control points, value effects, root-cause hypotheses or adjacent-workflow discovery. Do not load products, infer demand from ICB/sector patterns, or promote adjacent workflow hypotheses into canonical use cases.
+description: |-
+  Use when one known use case needs an upstream and downstream explanation.
+  - Map activities and handoffs with Porter categories.
+  - Test rival bottlenecks with an Ishikawa analysis.
+  Exclude building an inventory or selecting a commercial offer.
 ---
 
 # Enterprise Value-Chain & Causal Analysis

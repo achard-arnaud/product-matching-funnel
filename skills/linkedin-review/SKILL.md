@@ -1,6 +1,10 @@
 ---
 name: linkedin-review
-description: "LinkedIn — Comparer deux brouillons avant validation. Utiliser pour deux variantes non publiées destinées au même fil. Hors périmètre : Créer les commentaires initiaux. Traitement sur éléments fournis, sans connecteur ni envoi."
+description: |-
+  Use when two unpublished replies to the same thread need comparison.
+  - Compare accuracy, permission and cognitive effort.
+  - Reject both drafts if neither can be supported.
+  Exclude generating first comments and predicting conversion.
 ---
 # LinkedIn — Comparer deux brouillons avant validation
 

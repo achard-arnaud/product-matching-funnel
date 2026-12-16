@@ -1,6 +1,10 @@
 ---
 name: ai-hiring-workspace-intelligence
-description: Interpréter un corpus daté et dédupliqué d’offres d’emploi, pages carrières et signaux de recrutement pour inférer l’équipe, le delivery, la gouvernance, la plateforme, l’adoption, la maturité et le sourcing IA. Utiliser cette skill pour analyser le modèle opératoire visible par le recrutement ou pour la passe hiring d’un diagnostic de stratégie IA.
+description: |-
+  Use when a hiring corpus can clarify how an AI team operates.
+  - Deduplicate reopened jobs and identify role families.
+  - Contrast platform hiring with adoption roles.
+  Exclude filled-headcount estimates and claims of live deployment.
 ---
 
 # AI Hiring Workspace Intelligence

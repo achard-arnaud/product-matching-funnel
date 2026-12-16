@@ -1,4 +1,4 @@
 interface:
-  display_name: "Network Contact Intake"
-  short_description: "Normalise les contacts et résout les entités"
-  default_prompt: "Use $network-contact-intake to import this contact file and create canonical people, companies, and relationships."
+  display_name: Private contact intake
+  short_description: Normalize an authorized private contact export
+  default_prompt: Use $network-contact-intake to deduplicate people and resolve employers.

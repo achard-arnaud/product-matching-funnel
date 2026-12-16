@@ -1,6 +1,10 @@
 ---
 name: use-case-nudging
-description: Generate reviewable productivization, dependency-upsell, or cross-sell-package hypotheses from one company's existing use-case inventory and recorded feedback only. Use after use cases have been inventoried. Do not read ICB, sector rollups, enterprise demand profiles, product catalog, product fit, or infer initial account qualification.
+description: |-
+  Use when an existing use case register and its feedback support a reviewable hypothesis.
+  - Explore reusable assets and dependency-led expansion.
+  - Specify a falsifier before proposing a package.
+  Exclude sector rollups, product catalogs, account qualification and fit data.
 ---
 
 # Use-Case Nudging

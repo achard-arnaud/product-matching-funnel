@@ -1,6 +1,10 @@
 ---
 name: engagement-pilot-design
-description: Turn a validated product-fit result into a bounded commercial engagement hypothesis. Use when a matching artifact already exists and the user wants a pilot, proof of value, discovery agenda, sponsor or terrain engagement, measurable success criteria, baseline, guardrails, stop or scale criteria, economic hypothesis, or evidence-based contact angle. Do not research the company, define the product ICP, or decide product fit from scratch.
+description: |-
+  Use when a valid matching decision supports a discovery agenda or trial.
+  - Specify a baseline and measurable success criteria.
+  - Define guardrails, sponsor responsibilities and stop rules.
+  Exclude initial qualification and promises of commercial results.
 ---
 
 # Engagement Pilot Design

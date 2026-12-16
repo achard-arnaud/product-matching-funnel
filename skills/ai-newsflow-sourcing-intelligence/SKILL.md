@@ -1,6 +1,10 @@
 ---
 name: ai-newsflow-sourcing-intelligence
-description: Analyser le newsflow IA récent pour distinguer narration et exécution, mesurer l’évolution de la trajectoire et inférer gouvernance, maturité et posture faire, acheter ou s’allier par couche de capacité. Utiliser cette skill pour croiser annonces, partenariats, lancements, déploiements, nominations et recrutements dans une analyse stratégique.
+description: |-
+  Use when dated announcements need checking against evidence of execution.
+  - Separate launch claims from deployed capabilities.
+  - Assess build, buy or partner by capability.
+  Exclude broad corporate strategy and unverified partnership assumptions.
 ---
 
 # AI Newsflow Sourcing Intelligence

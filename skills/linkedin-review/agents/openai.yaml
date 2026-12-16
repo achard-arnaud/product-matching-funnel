@@ -1,4 +1,4 @@
 interface:
-  display_name: "LinkedIn — Comparer deux brouillons avant validation"
-  short_description: "Comparer deux brouillons avant validation sans envoi automatique"
-  default_prompt: "Utilise $linkedin-review pour deux variantes non publiées destinées au même fil. Vérifie les limites et motive la décision."
+  display_name: LinkedIn — compare drafts
+  short_description: Evaluate two drafts for the same audience
+  default_prompt: Use $linkedin-review to compare accuracy, permission and cognitive effort.

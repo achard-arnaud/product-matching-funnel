@@ -1,4 +1,4 @@
 interface:
-  display_name: "Network Study Orchestration"
-  short_description: "Crée et rafraîchit la file des études"
-  default_prompt: "Use $network-study-orchestration to queue or initialize company studies from the network registry."
+  display_name: Account study queue
+  short_description: Schedule new studies and refresh stale accounts
+  default_prompt: Use $network-study-orchestration to identify studies affected by a contact batch.

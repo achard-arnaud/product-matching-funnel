@@ -1,6 +1,10 @@
 ---
 name: network-study-orchestration
-description: Build and apply the company research and refresh queue from canonical network records. Use when a new contact batch should create company studies, when added people must propagate to their companies, when diagnostics are stale, or when high-priority screened accounts need initialization. Only orchestrate study lifecycle; do not perform company research, matching, contact targeting, or sector synthesis.
+description: |-
+  Use when canonical network changes require an account research queue.
+  - Identify studies affected by a contact batch.
+  - Plan initialization and refresh work.
+  Exclude conducting company research or assigning product fit.
 ---
 
 # Network Study Orchestration

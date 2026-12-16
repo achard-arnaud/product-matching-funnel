@@ -1,6 +1,10 @@
 ---
 name: linkedin-triage
-description: "LinkedIn — Qualifier une sollicitation entrante. Utiliser pour un fil ou un lot de commentaires reçus à prioriser. Hors périmètre : Rédiger une réponse. Traitement sur éléments fournis, sans connecteur ni envoi."
+description: |-
+  Use when one or more supplied threads need an intent and permission decision.
+  - Separate a courtesy reply from a concrete problem.
+  - Identify duplicates, refusals and clarification needs.
+  Exclude writing replies, scraping profiles and scoring product fit.
 ---
 # LinkedIn — Qualifier une sollicitation entrante
 

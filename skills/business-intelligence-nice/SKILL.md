@@ -1,6 +1,10 @@
 ---
 name: business-intelligence-nice
-description: Produce evidence-grounded business intelligence for Sarah-Pro, from a decision question through corporate strategy, organization and power, hiring and capabilities, newsflow, enterprise demand, offer truth, benchmarking, fit, and pilot design. Use for company or market analysis, strategic intelligence, due diligence, benchmarks, business notes, decision briefs, transformation diagnostics, offer/ICP work, or executive recommendations. Keep functional analysis independent from visual rendering and use nice-output-engine only after the content and evidence contracts are complete.
+description: |-
+  Use when Sarah-Pro needs a decision brief spanning market or company analysis.
+  - Benchmark strategic options against stated criteria.
+  - Summarize evidence, trade-offs and decision triggers.
+  Exclude standalone rendering and writing canonical funnel records.
 ---
 
 # Business Intelligence Nice

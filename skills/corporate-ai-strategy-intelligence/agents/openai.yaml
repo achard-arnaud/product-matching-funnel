@@ -1,4 +1,4 @@
 interface:
-  display_name: "Corporate AI Strategy Intelligence"
-  short_description: "Relie stratégie corporate et rôle réel de l’IA"
-  default_prompt: "Use $corporate-ai-strategy-intelligence to reconstruct corporate priorities before assessing the role of AI."
+  display_name: Corporate strategy evidence
+  short_description: Connect funded priorities to AI capabilities
+  default_prompt: Use $corporate-ai-strategy-intelligence to trace investments to business priorities.

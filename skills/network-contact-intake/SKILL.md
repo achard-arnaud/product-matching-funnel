@@ -1,6 +1,10 @@
 ---
 name: network-contact-intake
-description: Import and normalize a private contact file into canonical people, companies, and person-company relationships. Use when the user adds a network list, contact export, attendee file, or CRM-like table and wants entity IDs, deduplication, role hypotheses, provenance, privacy controls, or propagation to company records. Do not infer company demand, ICB truth, product fit, or buying authority.
+description: |-
+  Use when a supplied contact list must become canonical private records.
+  - Deduplicate people and resolve employers.
+  - Record relationships, provenance and unresolved matches.
+  Exclude classifying public comments and initiating outreach.
 ---
 
 # Network Contact Intake
