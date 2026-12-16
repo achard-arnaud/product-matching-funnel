@@ -36,3 +36,8 @@ class RoutingCardTests(unittest.TestCase):
                 titles.add(interface["display_name"])
                 self.assertIn("$" + name, interface["default_prompt"])
                 self.assertTrue(25 <= len(interface["short_description"]) <= 64)
+
+    def test_generic_gap_request_is_not_an_ai_strategy_mandate(self):
+        meta = yaml.safe_load((ROOT / "skills/ai-strategy-control-tower/SKILL.md").read_text().split("---", 2)[1])
+        self.assertIn("explicit AI", meta["description"])
+        self.assertIn("generic gap", meta["description"])

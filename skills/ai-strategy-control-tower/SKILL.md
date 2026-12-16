@@ -1,10 +1,10 @@
 ---
 name: ai-strategy-control-tower
 description: |-
-  Use when a full company AI assessment spans several research lanes.
+  Use when an explicit AI strategy or maturity assessment spans several research lanes.
   - Reconcile strategy, operating model and governance.
   - Brief executives on maturity and sourcing trade-offs.
-  Exclude single-lane analysis and account-to-offer matching.
+  Exclude generic gap reviews without an AI mandate, single-lane analysis and offer matching.
 ---
 
 # AI Strategy Control Tower

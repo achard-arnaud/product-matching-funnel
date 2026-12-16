@@ -28,8 +28,8 @@
   {
     "name": "ai-strategy-control-tower",
     "source": "skills/ai-strategy-control-tower/SKILL.md",
-    "blob": "1a2eacfab25e5c486f06efac4f3c5527c7ab3f9a",
-    "bytes": 3996,
+    "blob": "25de21fe83c60b28e3ffa8dbc222dcc827dc6f2d",
+    "bytes": 4046,
     "reference_links": 3,
     "eval_file": true,
     "stage": "G3",

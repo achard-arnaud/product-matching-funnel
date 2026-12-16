@@ -69,3 +69,23 @@ def is_complete(demand: Mapping[str, Any]) -> bool:
 
 def count_unknowns(demand: Mapping[str, Any]) -> int:
     return sum(1 for field in KNOWABLE_FIELDS if not demand.get(field, {}).get("known"))
+
+
+def blind_projection(envelope: Mapping[str, Any]) -> dict[str, dict]:
+    """Project reviewed facts for an analyst. Never send the raw envelope.
+
+    Input values must already be reviewed and scrubbed. This is a structural
+    boundary, not a free-text classifier. Omitted dimensions remain unknown.
+    """
+    result = {}
+    for key in (*KNOWABLE_FIELDS, "max_hours", "response"):
+        if key not in envelope:
+            continue
+        fact = envelope[key]
+        if (not isinstance(fact, Mapping) or set(fact) != {"value", "claim_id"}
+                or not isinstance(fact["claim_id"], str) or not fact["claim_id"].strip()
+                or type(fact["value"]) not in (int, float, str)):
+            raise DemandContaminationError(f"unreviewed or nested field: {key}")
+        result[key] = dict(fact)
+    assert_no_product_fields(result)
+    return result
