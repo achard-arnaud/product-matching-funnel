@@ -11,6 +11,7 @@ re-reviewed by its expiry).
 from __future__ import annotations
 
 from pathlib import Path
+from math import isfinite
 from typing import Any, Sequence
 
 from app.event_journal import EventJournal
@@ -71,6 +72,14 @@ def decide_fit(
 
     is_override = False
     if verdict == "PURSUE":
+        from app.fit_guard import verify_fit_inputs
+
+        if type(score_value) not in (float, int) or not isfinite(score_value) or not 0 <= score_value <= 1:
+            raise FitLifecycleError("invalid score")
+        try:
+            verify_fit_inputs(root, assessment, gates)
+        except ValueError as exc:
+            raise FitLifecycleError(str(exc)) from exc
         # Absolutely non-negotiable: no override parameter can make this
         # true when gates/blockers are unresolved.
         if not can_compute_score(gates, open_blocker_count=open_blocker_count):

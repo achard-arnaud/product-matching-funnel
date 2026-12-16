@@ -131,6 +131,7 @@ def publish_version(
             "product_version_id": version["product_version_id"],
             "snapshot_id": snapshot_id,
             "supersedes_snapshot_id": snapshot["supersedes_snapshot_id"],
+            "content_hash": snapshot["content_hash"],
         },
         idempotency_key=f"product-published:{snapshot_id}",
     )

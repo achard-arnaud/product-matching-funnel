@@ -65,8 +65,8 @@ class ExhaustiveGateMatrixTests(unittest.TestCase):
         gates = [GateResult("g1", "g1", True)]
         self.assertFalse(can_compute_score(gates, open_blocker_count=1))
 
-    def test_no_gates_and_no_blockers_allows_scoring(self) -> None:
-        self.assertTrue(can_compute_score([], open_blocker_count=0))
+    def test_no_gates_is_an_incomplete_assessment(self) -> None:
+        self.assertFalse(can_compute_score([], open_blocker_count=0))
 
 
 class FailedGateReasonsTests(unittest.TestCase):

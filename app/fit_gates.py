@@ -22,6 +22,7 @@ class GateResult:
     name: str
     passed: bool
     reason: str | None = None
+    severity: str | None = None
 
 
 @dataclass(frozen=True)
@@ -41,18 +42,32 @@ def evaluate_hard_gates(product_snapshot: Mapping, gate_checks: Sequence[Mapping
     -- this module doesn't itself decide *how* a gate is checked (that's
     domain-specific, e.g. a compliance questionnaire), only enforces that
     every hard_gate named on the snapshot has a corresponding result."""
-    hard_gate_names = list(product_snapshot["content"]["hard_gates"])
-    checks_by_name = {c["gate_id"]: c for c in gate_checks}
-    results = []
-    for name in hard_gate_names:
-        check = checks_by_name.get(name)
-        if check is None:
-            results.append(GateResult(gate_id=name, name=name, passed=False, reason="not yet evaluated"))
-        else:
-            results.append(
-                GateResult(gate_id=name, name=name, passed=bool(check["passed"]), reason=check.get("reason"))
-            )
-    return results
+    records = product_snapshot["content"]["hard_gates"]
+    if not isinstance(records, (list, tuple)):
+        raise ValueError("hard_gates must be an ordered list")
+    catalog = {}
+    for item in records:
+        if isinstance(item, str):
+            item = {"id": item, "test": item}
+        if not isinstance(item, Mapping):
+            raise ValueError("malformed gate definition")
+        code = item.get("id")
+        if not isinstance(code, str) or not code.strip() or code != code.strip() or code in catalog:
+            raise ValueError("missing or duplicate gate identifier")
+        catalog[code] = item
+    checks = {}
+    for row in gate_checks:
+        if not isinstance(row, Mapping) or type(row.get("passed")) is not bool:
+            raise ValueError("gate verdict must be a boolean")
+        key = row.get("gate_id")
+        if not isinstance(key, str) or key not in catalog or key in checks:
+            raise ValueError("duplicate or unknown gate check")
+        checks[key] = row
+    return [
+        GateResult(code, item.get("test") or code, checks.get(code, {}).get("passed", False),
+                   checks[code].get("reason") if code in checks else "not yet evaluated", item.get("severity"))
+        for code, item in catalog.items()
+    ]
 
 
 def can_compute_score(gates: Sequence[GateResult], *, open_blocker_count: int) -> bool:
@@ -61,9 +76,9 @@ def can_compute_score(gates: Sequence[GateResult], *, open_blocker_count: int) -
     condition is false -- this is deliberately the *only* function in
     this module that decides scorability, so there is exactly one place
     to audit for a bypass."""
-    if open_blocker_count > 0:
+    if type(open_blocker_count) is not int or open_blocker_count != 0 or not gates:
         return False
-    return all(g.passed for g in gates)
+    return len({g.gate_id for g in gates}) == len(gates) and all(g.passed is True for g in gates)
 
 
 def failed_gate_reasons(gates: Sequence[GateResult]) -> list[str]:
