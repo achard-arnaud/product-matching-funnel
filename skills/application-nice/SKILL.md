@@ -76,3 +76,7 @@ For each gate, record likely concern, evidence, residual risk, validation questi
 - Expose gaps and bridge them with adjacent evidence, a validation question, or a bounded learning plan.
 - Keep the CV source stable; make targeted variants, never silent replacements.
 - Render only after the content, evidence, and persona checks pass.
+
+## Decision check
+
+When a role requirement lacks direct evidence in the selected profile, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

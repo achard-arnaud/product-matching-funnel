@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Reconstruct the timeline of AI launch announcements and deployments",
+    "should_trigger": true
+  },
+  {
+    "query": "What does this partnership announcement actually say about outsourcing?",
+    "should_trigger": true
+  },
+  {
+    "query": "Classify these recent product events by build, buy or partner",
+    "should_trigger": true
+  },
+  {
+    "query": "Does the claimed rollout have a follow-up beyond the initial press release?",
+    "should_trigger": true
+  },
+  {
+    "query": "Identify contradictions across this quarter’s announcements",
+    "should_trigger": true
+  },
+  {
+    "query": "Distinguish repeat syndications from new project milestones",
+    "should_trigger": true
+  },
+  {
+    "query": "Track changes in sourcing signals over the past 90 days",
+    "should_trigger": true
+  },
+  {
+    "query": "Compare dates of announcements and availability to customers",
+    "should_trigger": true
+  },
+  {
+    "query": "Assess whether the vendor announcement indicates a pilot or a signed production deployment",
+    "should_trigger": true
+  },
+  {
+    "query": "Summarize what recent public events reveal about AI momentum",
+    "should_trigger": true
+  },
+  {
+    "query": "Analyze these AI vacancy histories for signs of an in-house team",
+    "should_trigger": false
+  },
+  {
+    "query": "Separate reopened ML roles from net new demand for staff",
+    "should_trigger": false
+  },
+  {
+    "query": "Adapt my CV to this job posting",
+    "should_trigger": false
+  },
+  {
+    "query": "Check which requirements my own employment record supports",
+    "should_trigger": false
+  },
+  {
+    "query": "Trace funded business priorities from annual reports",
+    "should_trigger": false
+  },
+  {
+    "query": "Is the AI initiative tied to a documented corporate transformation?",
+    "should_trigger": false
+  },
+  {
+    "query": "Le fit Astraforge est validé : construis le plus petit pilote prouvable.",
+    "should_trigger": false
+  },
+  {
+    "query": "À partir du match, prépare la baseline, les KPI, guardrails et critères stop/scale.",
+    "should_trigger": false
+  },
+  {
+    "query": "Décompose ce use case de traitement de réclamations avec Porter et Ishikawa.",
+    "should_trigger": false
+  },
+  {
+    "query": "Analyse les étapes amont et aval autour de UC-14 et ses points de contrôle.",
+    "should_trigger": false
+  }
+]

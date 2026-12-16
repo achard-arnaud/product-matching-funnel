@@ -75,3 +75,7 @@ Fail or remain incomplete when:
 - an adjacent workflow is silently promoted to a UC;
 - an Ishikawa cause is asserted without basis;
 - the analysis claims a complete enterprise value chain from partial evidence.
+
+## Decision check
+
+When a local delay has several plausible causes, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

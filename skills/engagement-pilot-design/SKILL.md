@@ -39,3 +39,7 @@ Reject a pilot that measures only activity or token use, lacks a baseline plan, 
 Use the `Roadmap Acceleration Proof` only when Astraforge was selected by the matcher. Measure flow and quality together: cycle time, throughput, rework or accepted quality, supervision effort, incidents, and full AI cost.
 
 Use `python scripts/build_reach_hypotheses.py <study_dir>` to scaffold bounded reach records. Keep them blocked while priority claims, gap claims, product proof, or current-role validation are missing.
+
+## Decision check
+
+When the pilot could improve a proxy while harming the real workflow, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

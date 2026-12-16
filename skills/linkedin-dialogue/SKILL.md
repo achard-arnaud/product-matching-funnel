@@ -22,3 +22,7 @@ Sortie privée : décision, motif observable, inconnue, prochaine action faculta
 « Pas intéressé » → clôture sans relance.
 
 En cas d'ambiguïté uniquement, lire [les frontières](references/limits.md).
+
+## Decision check
+
+When silence could be mistaken for permission to contact again, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

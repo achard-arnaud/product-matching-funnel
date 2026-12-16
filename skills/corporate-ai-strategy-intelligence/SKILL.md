@@ -61,3 +61,7 @@ Alimenter `artifacts/02_corporate_strategy.md` et transmettre aux autres passes 
 - les preuves discriminantes attendues dans leadership, recrutements et newsflow.
 
 Ne proposer qu’une hypothèse préliminaire de maturité : la confirmer avec les preuves d’organisation et de delivery.
+
+## Decision check
+
+When a strategic goal is presented as a funded initiative, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

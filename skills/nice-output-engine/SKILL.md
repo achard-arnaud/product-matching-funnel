@@ -53,3 +53,7 @@ Registered families:
 ## Add templates progressively
 
 Register every template in `templates/manifest.json` with its page range, orientation, input family, and intended use. Reuse `templates/universal-document.html.j2` for new narrative families before creating another renderer. Add one representative example and test the minimum and maximum page contracts. Do not duplicate business logic inside templates.
+
+## Decision check
+
+When a page contract cannot accommodate all requested content, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

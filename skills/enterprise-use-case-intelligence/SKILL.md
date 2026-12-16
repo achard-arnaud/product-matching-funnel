@@ -63,3 +63,7 @@ Never:
 - create upsell/cross-sell conclusions.
 
 The inventory is demand-side truth. Value-chain analysis and graph views are downstream analytical layers; nudging is a downstream consumer with stricter input boundaries.
+
+## Decision check
+
+When a refreshed workflow resembles an existing case, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

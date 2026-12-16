@@ -47,3 +47,7 @@ Read [gates.md](references/gates.md) before eligibility decisions, [scoring.md](
 - Keep the top-level decision identical to the selected match decision and calculate scores with the canonical weights.
 - Do not prefer the most sophisticated offer by default.
 - Do not perform fresh research or detailed pilot design.
+
+## Decision check
+
+When a high score conflicts with one decisive gate, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

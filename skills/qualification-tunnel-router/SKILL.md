@@ -149,3 +149,7 @@ Preserve every contract artifact. Never skip a handoff because equivalent inform
 ## LinkedIn
 
 For a supplied thread, use references/routing-table.md and select one LinkedIn owner only. Stop on refusal or conflicting identities. No connector or send. A reply is not a fit. Pass only a sanitized account reference to screening after human review. Keep enterprise research product-blind.
+
+## Decision check
+
+When a request crosses stages or resumes after a context reset, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

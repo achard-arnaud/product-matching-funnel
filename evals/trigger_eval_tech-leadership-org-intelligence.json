@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Reconstruct public reporting lines between the CIO and data team",
+    "should_trigger": true
+  },
+  {
+    "query": "Build an evidence-graded map of technology leadership",
+    "should_trigger": true
+  },
+  {
+    "query": "Who holds the documented AI governance mandate in this subsidiary?",
+    "should_trigger": true
+  },
+  {
+    "query": "Separate formal hierarchy from influence using the supplied public sources",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepare a hypothetical RACI for technology decision rights",
+    "should_trigger": true
+  },
+  {
+    "query": "Contrast group and subsidiary leadership responsibilities",
+    "should_trigger": true
+  },
+  {
+    "query": "Verify whether public role claims are current before drawing the org chart",
+    "should_trigger": true
+  },
+  {
+    "query": "Map the AI committee’s remit from its charter and appointments",
+    "should_trigger": true
+  },
+  {
+    "query": "Create a leadership note covering product, data and engineering mandates",
+    "should_trigger": true
+  },
+  {
+    "query": "Identify the missing evidence needed to confirm this reporting relationship",
+    "should_trigger": true
+  },
+  {
+    "query": "Analyze these AI vacancy histories for signs of an in-house team",
+    "should_trigger": false
+  },
+  {
+    "query": "Separate reopened ML roles from net new demand for staff",
+    "should_trigger": false
+  },
+  {
+    "query": "Reconstruct the timeline of AI launch announcements and deployments",
+    "should_trigger": false
+  },
+  {
+    "query": "What does this partnership announcement actually say about outsourcing?",
+    "should_trigger": false
+  },
+  {
+    "query": "Adapt my CV to this job posting",
+    "should_trigger": false
+  },
+  {
+    "query": "Check which requirements my own employment record supports",
+    "should_trigger": false
+  },
+  {
+    "query": "For Sarah-Pro, compare three market-entry options and give an evidence-led decision",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepare a Sarah-Pro country opportunity brief with assumptions and alternatives",
+    "should_trigger": false
+  },
+  {
+    "query": "Le fit Astraforge est validé : construis le plus petit pilote prouvable.",
+    "should_trigger": false
+  },
+  {
+    "query": "À partir du match, prépare la baseline, les KPI, guardrails et critères stop/scale.",
+    "should_trigger": false
+  }
+]
