@@ -66,3 +66,16 @@ class RunTests(unittest.TestCase):
             self.assertFalse(out.is_current("fa1"))
             self.assertIn(results["fa1"], {"invalidated", "duplicate", "unchanged"})
         self.assertEqual(self.log.load().active, 2)
+
+    def test_explicit_opt_in_and_reviewed_scope(self):
+        from app.funnel_run import review_dispatch
+
+        self.run_fit()
+        self.advance("target", role_verified=True, ready_authority=True)
+        self.advance("engagement", permission=True, human_review=True)
+        kwargs = dict(now="2026-03-11", refused=False, permission=True)
+        self.assertIsNone(review_dispatch(self.root, self.scope, self.scope, **kwargs))
+        switched = ("ws-a", "profile-b", "case-a", "fa1")
+        with self.assertRaises(PermissionError):
+            review_dispatch(self.root, switched, self.scope, enabled=True, **kwargs)
+        self.assertFalse(review_dispatch(self.root, self.scope, self.scope, enabled=True, **kwargs)["send"])
