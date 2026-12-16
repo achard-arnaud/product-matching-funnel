@@ -1,6 +1,10 @@
 ---
 name: linkedin-reply
-description: "LinkedIn — Préparer une première contribution. Utiliser pour un post fourni et une demande de premier commentaire. Hors périmètre : Poursuivre une conversation existante. Traitement sur éléments fournis, sans connecteur ni envoi."
+description: |-
+  Use when a user asks to join a public thread for the first time.
+  - Suggest three distinct angles on one concrete detail.
+  - Offer a useful example without a pitch.
+  Exclude ongoing conversations, inbound triage and posting.
 ---
 # LinkedIn — Préparer une première contribution
 

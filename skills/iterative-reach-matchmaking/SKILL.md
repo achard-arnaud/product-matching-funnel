@@ -1,6 +1,10 @@
 ---
 name: iterative-reach-matchmaking
-description: Build an evidence-bounded first-wave and second-wave stakeholder/reach strategy after a valid positive company-product fit, bridging ICP personas, private contact targets, organization/decision evidence, current newsflow and relevant company use cases. Use when the user asks who to contact first or next, which promoter/prescriber/user/technical/veto roles matter, how to expand a second round, or how current newsflow changes outreach timing. Do not recompute fit, infer authority from titles, send outbound messages, or target people before role/fit gates are satisfied.
+description: |-
+  Use when an eligible account needs a sequenced approach across stakeholder roles.
+  - Plan the first contact wave and the evidence it should elicit.
+  - Revise the next wave after feedback.
+  Exclude initial ranking alone, bypassing refusals and sending messages.
 ---
 
 # Iterative Reach Matchmaking

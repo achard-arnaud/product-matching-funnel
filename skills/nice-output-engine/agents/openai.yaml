@@ -1,8 +1,7 @@
 interface:
-  display_name: Nice Output Engine
-  short_description: Validated multi-template business document rendering
-  default_prompt: Use $nice-output-engine to render this validated content specification
-    into the appropriate polished artifact.
+  display_name: Decision brief rendering
+  short_description: Render approved content and inspect layout
+  default_prompt: Use $nice-output-engine to produce a structured HTML or PDF brief.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

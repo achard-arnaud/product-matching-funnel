@@ -1,6 +1,10 @@
 ---
 name: qualification-tunnel-router
-description: Route LinkedIn inbound triage and draft review, private-network intake, demand/use-case/value-chain lifecycle, B2B qualification, iterative stakeholder reach and post-use-case nudging through the correct owner skill. Use when the user adds contacts, asks for ICB mapping, wants to create or refresh studies, harvest or analyze use cases, qualify a company, assess product fit, select or expand people after a match, consolidate a sector, generate nudges, resolve a workflow blocker, or determine the next governed step. Only route and check handoff artifacts; do not perform substantive analysis.
+description: |-
+  Use when the next step, prerequisite or handoff across stages is unclear.
+  - Identify the owner of a blocked workflow.
+  - Plan a short sequence with explicit artifact checks.
+  Exclude performing the assigned analysis or bypassing a gate.
 ---
 
 # Qualification Tunnel Router

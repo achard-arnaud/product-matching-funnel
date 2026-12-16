@@ -1,6 +1,10 @@
 ---
 name: tech-leadership-org-intelligence
-description: Reconstituer l’organisation dirigeante, technologique, data, IA et produit d’un groupe multi-entités à partir de sources publiques, avec niveaux de preuve, organigramme analytique, système de décision, RACI hypothétique, fiches de personnes et cartographie d’influence. Utiliser cette skill pour une stratégie de compte, une due diligence, une candidature, une analyse de gouvernance ou la production d’une note DOCX vérifiée visuellement.
+description: |-
+  Use when public evidence must establish technology, data or AI governance.
+  - Reconstruct reporting lines across entities.
+  - Separate confirmed mandates from a hypothetical RACI.
+  Exclude ranking private contacts or equating title with authority.
 ---
 
 # Tech Leadership Org Intelligence

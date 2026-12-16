@@ -1,6 +1,10 @@
 ---
 name: ai-strategy-control-tower
-description: Orchestrer une recherche publique approfondie sur la stratégie IA réelle d’une entreprise, depuis la trajectoire corporate jusqu’à la gouvernance, au modèle opératoire, à la maturité et aux choix faire, acheter ou s’allier. Utiliser cette skill pour un diagnostic complet, une note de direction, une due diligence stratégique ou la coordination des skills corporate, leadership, recrutement et newsflow.
+description: |-
+  Use when a full company AI assessment spans several research lanes.
+  - Reconcile strategy, operating model and governance.
+  - Brief executives on maturity and sourcing trade-offs.
+  Exclude single-lane analysis and account-to-offer matching.
 ---
 
 # AI Strategy Control Tower

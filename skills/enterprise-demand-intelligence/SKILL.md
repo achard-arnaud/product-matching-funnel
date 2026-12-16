@@ -1,6 +1,10 @@
 ---
 name: enterprise-demand-intelligence
-description: Build evidence-based demand intelligence for a target company before any product recommendation. Use for account research, strategic priorities, organization and power mapping, hiring and capability signals, newsflow, AI maturity, buying context, capability gaps, build-buy-partner posture, and public evidence needed to qualify a lead. Do not load, score, or recommend Astraforge or any offer while this skill is active.
+description: |-
+  Use when a named company needs an evidence-based demand profile before matching.
+  - Trace strategic aims to operational gaps.
+  - Record buyer context, contradictions and validation questions.
+  Exclude offer catalogs, product fit and pilot design.
 ---
 
 # Enterprise Demand Intelligence

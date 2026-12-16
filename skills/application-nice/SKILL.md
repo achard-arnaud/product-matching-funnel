@@ -1,6 +1,10 @@
 ---
 name: application-nice
-description: Analyse a job opportunity and build an evidence-led, persona-specific application or interview pack for François-Pro or Sarah-Pro. Use for job search, role and company due diligence, CV targeting, cover or recruiter messages, application portfolios, interview preparation, success profiles, candidate-role fit, or 30/60/90-day hypotheses. Always confirm the active persona before reading candidate assets. Use one shared application OS but keep François and Sarah sources, templates, examples, claims, metrics, and outputs strictly segregated.
+description: |-
+  Use when a role, candidate profile and hiring decision guide the work.
+  - Assess candidate fit against job requirements.
+  - Prepare a CV, interview brief or recruiter reply.
+  Exclude sales prospecting and mixed candidate profiles.
 ---
 
 # Application Nice

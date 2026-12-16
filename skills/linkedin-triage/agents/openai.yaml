@@ -1,4 +1,4 @@
 interface:
-  display_name: "LinkedIn — Qualifier une sollicitation entrante"
-  short_description: "Qualifier une sollicitation entrante sans envoi automatique"
-  default_prompt: "Utilise $linkedin-triage pour un fil ou un lot de commentaires reçus à prioriser. Vérifie les limites et motive la décision."
+  display_name: LinkedIn — inbound triage
+  short_description: Classify supplied conversations without drafting
+  default_prompt: Use $linkedin-triage to separate a courtesy reply from a concrete problem.

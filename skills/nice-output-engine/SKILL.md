@@ -1,6 +1,10 @@
 ---
 name: nice-output-engine
-description: Render structured, decision-ready content into polished HTML, PDF, and page PNG artifacts with isolated design tokens, selectable templates, minimum typography and padding, page-contract checks, and automated visual QA. Use after a functional skill has completed the research and content model, for executive briefs, benchmarks, business notes, application packs, or a new reusable document template. Do not perform research, scoring, or business analysis.
+description: |-
+  Use when a completed content model needs a formatted output and visual checks.
+  - Produce a structured HTML or PDF brief.
+  - Check page images for clipping and legibility.
+  Exclude new research, changing claims and generating evidence.
 ---
 
 # Nice Output Engine

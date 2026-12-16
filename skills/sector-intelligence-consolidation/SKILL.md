@@ -1,6 +1,10 @@
 ---
 name: sector-intelligence-consolidation
-description: Consolidate evidence from multiple current company studies in one ICB sector into recurring strategic priorities, capability gaps, maturity patterns, training themes, use cases by line of business, contradictions, dependencies and unknowns. Use only when at least three sufficiently complete account studies share a defensible ICB sector. Do not generalize from contact counts, stale studies, mixed sectors, repeated unsupported hypotheses, or use the sector rollup as a nudging input.
+description: |-
+  Use when at least three current, sufficiently complete studies share a defensible sector.
+  - Compare repeated capability gaps and conflicting evidence.
+  - Summarize maturity and training themes by activity.
+  Exclude single-account proof and feeding sector claims to nudging.
 ---
 
 # Sector Intelligence Consolidation

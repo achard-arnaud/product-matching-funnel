@@ -1,6 +1,10 @@
 ---
 name: linkedin-dialogue
-description: "LinkedIn — Traiter le dernier tour ou une relance. Utiliser pour un échange réel ou une demande explicite de reprise après silence. Hors périmètre : Classer un lot de fils. Traitement sur éléments fournis, sans connecteur ni envoi."
+description: |-
+  Use when a supplied conversation has a new turn or a request to revisit silence.
+  - Answer the latest correction in context.
+  - Decide whether a fresh reason warrants a follow-up.
+  Exclude first comments, renewed contact after refusal and sending.
 ---
 # LinkedIn — Traiter le dernier tour ou une relance
 

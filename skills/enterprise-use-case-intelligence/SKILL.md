@@ -1,6 +1,10 @@
 ---
 name: enterprise-use-case-intelligence
-description: Build or refresh a product-blind inventory of AI and automation use cases for one company study, including workflow, evidence status, maturity, explicit dependencies, repeatability, reusable assets, feedback and unknowns. Use when the user wants to harvest, consolidate, add, update or validate use flows/use cases beneath an enterprise study, including validation of adjacent workflow hypotheses discovered by value-chain analysis. Do not load product profiles, score offer fit, infer sector demand, or create nudges.
+description: |-
+  Use when a company study needs a product-blind register of AI or automation uses.
+  - Add a sourced workflow with dependencies.
+  - Refresh maturity and recorded feedback.
+  Exclude deep causal diagnosis and expansion proposals.
 ---
 
 # Enterprise Use-Case Intelligence

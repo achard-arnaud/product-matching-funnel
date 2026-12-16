@@ -1,6 +1,10 @@
 ---
 name: person-opportunity-targeting
-description: Select and rank private network contacts only after an existing company-product fit decision. Use when a qualified study has a recommended offer and the user wants initial sponsor, terrain-owner, technical-sponsor, veto or persona-overlap contact candidates, validation priorities, or a person-company-product target list. Do not research the company, change product fit, infer buying authority from a title, or decide the final first/second outreach wave.
+description: |-
+  Use when a current positive fit permits a first shortlist of authorized contacts.
+  - Identify sponsor, operator and veto candidates.
+  - Rank missing role checks before engagement.
+  Exclude public organization research and multi-wave sequencing.
 ---
 
 # Person Opportunity Targeting

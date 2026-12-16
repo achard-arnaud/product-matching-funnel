@@ -1,6 +1,10 @@
 ---
 name: linkedin-resource
-description: "LinkedIn — Vérifier une ressource ou un pont vers une offre. Utiliser pour une demande explicite de documentation ou une assertion à valider. Hors périmètre : Établir le fit à partir du fil. Traitement sur éléments fournis, sans connecteur ni envoi."
+description: |-
+  Use when a supplied request needs a relevant source or an offer assertion checked.
+  - Verify sharing rights and select a useful passage.
+  - Check a product claim against a current approved fit.
+  Exclude inferring fit from a thread, changing access and sending.
 ---
 # LinkedIn — Vérifier une ressource ou un pont vers une offre
 

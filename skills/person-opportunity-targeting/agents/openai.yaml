@@ -1,4 +1,4 @@
 interface:
-  display_name: "Person Opportunity Targeting"
-  short_description: "Sélectionne les contacts après product fit"
-  default_prompt: "Use $person-opportunity-targeting to rank relevant contacts after a company-product fit decision exists."
+  display_name: Contact shortlist
+  short_description: Rank private contacts after account fit
+  default_prompt: Use $person-opportunity-targeting to identify sponsor, operator and veto candidates.

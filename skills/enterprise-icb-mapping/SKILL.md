@@ -1,6 +1,10 @@
 ---
 name: enterprise-icb-mapping
-description: Map canonical company records to the FTSE Russell Industry Classification Benchmark with explicit level, evidence, confidence, conflicts, and validation status. Use when companies need ICB industry, supersector, sector, or subsector candidates for segmentation and sector rollups. Do not classify from contact job titles, force unknown companies, or treat name-pattern candidates as validated ICB assignments.
+description: |-
+  Use when canonical company records require industry segmentation.
+  - Propose an ICB level from operating activities.
+  - Flag ambiguous subsidiaries or conflicting sector evidence.
+  Exclude classifying a company from a contact title or assigning sales priority.
 ---
 
 # Enterprise ICB Mapping
