@@ -14,10 +14,9 @@ from contextlib import closing, contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 
-from app.funnel_gates import CHECKS, STAGES, State, advance, invalidate
+from app.funnel_gates import CHECKS, REWIND_TO, STAGES, State, advance, invalidate
 
-_FRONTIERS = {"identity": "account", "evidence": "demand", "offer": "fit",
-              "role": "target", "permission": "engagement"}
+_FRONTIERS = {key: STAGES[index] for key, index in REWIND_TO.items()}
 _COMMAND = ("revision", "event", "stage", "digest", "verdict")
 _OK = {"pass", "reviewed", "duplicate", "invalidated", "unchanged"}
 

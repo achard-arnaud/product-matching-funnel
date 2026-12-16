@@ -61,3 +61,9 @@ python scripts/skill_captests.py score "$HOME/pmf-review-new"
 ```
 
 Entre ces commandes, ne donner au lecteur que tasks.json. Le correcteur conserve key.json. Le lecteur dépose un objet answers.json qui associe chaque identifiant à un booléen. Utiliser un dossier privé neuf à chaque opération. Ne jamais déposer les entrées client dans Git.
+
+## Seconde lecture en compétition
+
+Après #123, deux lecteurs ont choisi parmi les 28 descriptions révisées ou une abstention pour 32 requêtes inédites portant principalement sur des établissements de santé. Chacun a retrouvé 28 propriétaires et 4 abstentions. Ni clé ni exemple corrigé dans l'entrée. Le profil de la note de décision et le minimum d'études pour une consolidation sectorielle restent à vérifier par la skill après routage. Ce petit échantillon de demandes explicites ne mesure pas la qualité de livraison, le transfert terrain ou les usages ambigus spontanés.
+
+Un contrôle complémentaire de la chaîne graphe → journal a reproduit une erreur sur le retrait d'une permission. La table de reprise est désormais commune au moteur et au journal. Le cas test_permission_then_role_reopens_only_required_steps vérifie un retour successif à G6 puis G5, sans retrait de G4. Les brouillons restent indisponibles après le retrait.
