@@ -12,6 +12,7 @@ from app.fit_guard import verify_fit_inputs
 from app.fit_store import get_fit
 from app.fit_targeting_gate import can_create_target_plan
 from app.funnel_evidence import EvidenceGraph
+from app.funnel_gates import REWIND_TO
 from app.funnel_journal import FunnelJournal
 from app.product_policy import compute_content_hash
 
@@ -77,7 +78,7 @@ def rewind(root, context, projection, source, *, event):
     for pair, reason in graph.withdraw(source).items():
         log = bind(root, *context, pair)
         state = log.load()
-        if state.active <= {"identity": 1, "evidence": 2, "offer": 3}[reason]:
+        if state.active <= REWIND_TO[reason]:
             result[pair] = "unchanged"
             continue
         _, status = log.invalidate(revision=len(state.receipts), changed=reason, event=event)

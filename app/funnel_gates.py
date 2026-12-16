@@ -2,6 +2,7 @@
 from dataclasses import dataclass
 
 STAGES = ("intake", "account", "demand", "fit", "target", "engagement")
+REWIND_TO = {"identity": 1, "evidence": 2, "offer": 3, "role": 4, "permission": 5}
 CHECKS = (
     ("scope_verified", "actionable"),
     ("resolved", "authorized"),
@@ -58,10 +59,9 @@ def advance(state, scope, revision, event, stage, digest, checks):
 
 def invalidate(state, revision, changed):
     """One account / offer pair. Preserve receipts and terminal refusal."""
-    frontier = {"identity": 1, "evidence": 2, "offer": 3, "role": 4, "permission": 5}
-    if revision != len(state.receipts) or changed not in frontier:
+    if revision != len(state.receipts) or changed not in REWIND_TO:
         raise ValueError("invalid revision or dependency")
-    i = frontier[changed]
+    i = REWIND_TO[changed]
     if i >= state.active or state.stopped:
         return state
     marker = Receipt("", STAGES[i], revision, changed)

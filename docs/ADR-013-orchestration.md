@@ -60,7 +60,7 @@ Si plusieurs accroches convergent, appliquer d'abord les exclusions et le refus.
 | fit | un besoin et une version d'offre | la décision peut être négative |
 | role, permission, action, observation | respectivement fit, rôle, permission, action | pas d'action déduite d'un titre |
 
-Extensions à instruire : établissement, zone, campagne, fenêtre, capacité, prescripteur et événement. Une relation site → zone ou campagne → fenêtre est un contexte de recherche. Elle ne se projette pas en preuve de besoin. Seules les pièces primaires datées peuvent soutenir ce dernier. Un retrait de rôle ou de permission doit être appliqué directement au journal concerné tant que la projection graphe ne le propage pas.
+Extensions à instruire : établissement, zone, campagne, fenêtre, capacité, prescripteur et événement. Une relation site → zone ou campagne → fenêtre est un contexte de recherche. Elle ne se projette pas en preuve de besoin. Seules les pièces primaires datées peuvent soutenir ce dernier. Le retrait d’une permission rouvre G6. Le retrait du rôle rouvre G5 et invalide ses actions. Ces deux retours conservent le fit valide. Le graphe transmet la cause au journal, avec une seule table des frontières pour la reprise.
 
 ## Systèmes et trajectoire
 

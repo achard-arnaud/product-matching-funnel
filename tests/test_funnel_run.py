@@ -79,3 +79,23 @@ class RunTests(unittest.TestCase):
         with self.assertRaises(PermissionError):
             review_dispatch(self.root, switched, self.scope, enabled=True, **kwargs)
         self.assertFalse(review_dispatch(self.root, self.scope, self.scope, enabled=True, **kwargs)["send"])
+
+    def test_permission_then_role_reopens_only_required_steps(self):
+        self.run_fit()
+        self.advance("target", role_verified=True, ready_authority=True)
+        self.advance("engagement", permission=True, human_review=True)
+        g = EvidenceGraph("ws-a")
+        g.add("s", "source", origin="original")
+        for code, kind, parents in [
+            ("f", "fragment", ["s"]), ("c", "claim", ["f"]), ("a", "account", []),
+            ("n", "need", ["a", "c"]), ("o", "offer", []), ("fa1", "fit", ["n", "o"]),
+            ("r", "role", ["fa1"]), ("p", "permission", ["r"]), ("x", "action", ["p"]),
+        ]:
+            g.add(code, kind, parents=parents)
+        for key, frontier in [("p", 5), ("r", 4)]:
+            g, result = rewind(self.root, self.scope[:3], g.snapshot(), key, event="withdraw-" + key)
+            self.assertEqual(result["fa1"], "invalidated")
+            self.assertFalse(g.is_current("x"))
+            self.assertTrue(g.is_current("fa1"))
+            self.assertEqual(self.log.load().active, frontier)
+            self.assertIsNone(draft(self.root, self.scope, now="2026-03-11", refused=False, permission=True))
