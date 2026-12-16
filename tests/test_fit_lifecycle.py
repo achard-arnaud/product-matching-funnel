@@ -4,6 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from test_fit_convergence import seed
 from app.event_journal import EventJournal
 from app.fit_gates import GateResult
 from app.fit_lifecycle import (
@@ -50,6 +51,7 @@ class DecideFitTests(unittest.TestCase):
     def setUp(self) -> None:
         self._tmp = tempfile.TemporaryDirectory()
         self.root = Path(self._tmp.name)
+        self.reviewed = seed(self.root, ["g1"])
 
     def tearDown(self) -> None:
         self._tmp.cleanup()
@@ -64,7 +66,7 @@ class DecideFitTests(unittest.TestCase):
     def test_pursue_blocked_by_failed_gate_cannot_be_overridden(self) -> None:
         with self.assertRaises(FitLifecycleError):
             decide_fit(
-                self.root, _assessment(), verdict="PURSUE", gates=_failing_gates(), open_blocker_count=0,
+                self.root, self.reviewed, verdict="PURSUE", gates=_failing_gates(), open_blocker_count=0,
                 score_value=0.9, decided_by="alice", actor_role="fit_reviewer", decided_at="2026-01-05T00:00:00+00:00",
                 override_reason="I really think so", override_expiry="2026-02-01T00:00:00+00:00",
             )
@@ -72,14 +74,14 @@ class DecideFitTests(unittest.TestCase):
     def test_pursue_blocked_by_open_blocker_cannot_be_overridden(self) -> None:
         with self.assertRaises(FitLifecycleError):
             decide_fit(
-                self.root, _assessment(), verdict="PURSUE", gates=_passing_gates(), open_blocker_count=1,
+                self.root, self.reviewed, verdict="PURSUE", gates=_passing_gates(), open_blocker_count=1,
                 score_value=0.9, decided_by="alice", actor_role="fit_reviewer", decided_at="2026-01-05T00:00:00+00:00",
                 override_reason="reason", override_expiry="2026-02-01T00:00:00+00:00",
             )
 
     def test_pursue_with_high_score_and_clear_gates_succeeds(self) -> None:
         decided = decide_fit(
-            self.root, _assessment(), verdict="PURSUE", gates=_passing_gates(), open_blocker_count=0,
+            self.root, self.reviewed, verdict="PURSUE", gates=_passing_gates(), open_blocker_count=0,
             score_value=0.8, decided_by="alice", actor_role="fit_reviewer", decided_at="2026-01-05T00:00:00+00:00",
         )
         self.assertEqual("decided", decided["status"])
@@ -88,21 +90,21 @@ class DecideFitTests(unittest.TestCase):
     def test_pursue_below_threshold_requires_override_reason_and_expiry(self) -> None:
         with self.assertRaises(FitLifecycleError):
             decide_fit(
-                self.root, _assessment(), verdict="PURSUE", gates=_passing_gates(), open_blocker_count=0,
+                self.root, self.reviewed, verdict="PURSUE", gates=_passing_gates(), open_blocker_count=0,
                 score_value=0.2, decided_by="alice", actor_role="fit_reviewer", decided_at="2026-01-05T00:00:00+00:00",
             )
 
     def test_pursue_below_threshold_with_reason_but_no_expiry_rejected(self) -> None:
         with self.assertRaises(FitLifecycleError):
             decide_fit(
-                self.root, _assessment(), verdict="PURSUE", gates=_passing_gates(), open_blocker_count=0,
+                self.root, self.reviewed, verdict="PURSUE", gates=_passing_gates(), open_blocker_count=0,
                 score_value=0.2, decided_by="alice", actor_role="fit_reviewer", decided_at="2026-01-05T00:00:00+00:00",
                 override_reason="strategic account",
             )
 
     def test_pursue_below_threshold_with_bounded_override_succeeds(self) -> None:
         decided = decide_fit(
-            self.root, _assessment(), verdict="PURSUE", gates=_passing_gates(), open_blocker_count=0,
+            self.root, self.reviewed, verdict="PURSUE", gates=_passing_gates(), open_blocker_count=0,
             score_value=0.2, decided_by="alice", actor_role="fit_reviewer", decided_at="2026-01-05T00:00:00+00:00",
             override_reason="strategic account", override_expiry="2026-02-01T00:00:00+00:00",
         )

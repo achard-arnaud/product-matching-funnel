@@ -6,7 +6,7 @@ from pathlib import Path
 
 from app.fit_gates import GateResult, can_compute_score
 from app.fit_lifecycle import decide_fit, submit_for_review
-from app.fit_policy import create_input_lock
+from test_fit_convergence import seed
 from app.fit_scoring import compute_coverage, compute_explainable_score
 from app.fit_store import create_fit, get_fit, update_fit
 from app.fit_targeting_gate import can_create_target_plan
@@ -74,14 +74,11 @@ class DemandToFitToTargetingE2ETests(unittest.TestCase):
         self._tmp.cleanup()
 
     def _create_draft_fit(self, fit_id: str) -> dict:
-        lock = create_input_lock("d1", 2, "snap1")
+        lock = seed(self.root, ["SOC2"])["input_lock"]
         assessment = {
             "fit_assessment_id": fit_id,
             "workspace_id": "ws-a",
-            "input_lock": {
-                "demand_id": lock.demand_id, "demand_version": lock.demand_version,
-                "product_snapshot_id": lock.product_snapshot_id, "input_hash": lock.input_hash,
-            },
+            "input_lock": lock,
             "status": "draft",
             "gates": [], "coverage": None, "gaps": [], "alternatives": [], "counter_evidence": [],
             "score": None, "verdict": None,
