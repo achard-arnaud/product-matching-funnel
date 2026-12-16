@@ -1,6 +1,10 @@
 ---
 name: qualification-tunnel-router
-description: Route private-network intake, demand/use-case/value-chain lifecycle, B2B qualification, iterative stakeholder reach and post-use-case nudging through the correct owner skill. Use when the user adds contacts, asks for ICB mapping, wants to create or refresh studies, harvest or analyze use cases, qualify a company, assess product fit, select or expand people after a match, consolidate a sector, generate nudges, resolve a workflow blocker, or determine the next governed step. Only route and check handoff artifacts; do not perform substantive analysis.
+description: |-
+  Use when the next step, prerequisite or handoff across stages is unclear.
+  - Identify the owner of a blocked workflow.
+  - Plan a short sequence with explicit artifact checks.
+  Exclude performing the assigned analysis or bypassing a gate.
 ---
 
 # Qualification Tunnel Router
@@ -141,3 +145,11 @@ A blocker is not a terminal UI state. Return or expose:
 The resolver must advance toward the missing prerequisite, not modify a score/status to make the blocker disappear.
 
 Preserve every contract artifact. Never skip a handoff because equivalent information appears in chat context.
+
+## LinkedIn
+
+For a supplied thread, use references/routing-table.md and select one LinkedIn owner only. Stop on refusal or conflicting identities. No connector or send. A reply is not a fit. Pass only a sanitized account reference to screening after human review. Keep enterprise research product-blind.
+
+## Decision check
+
+When a request crosses stages or resumes after a context reset, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

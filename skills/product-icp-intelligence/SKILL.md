@@ -1,6 +1,10 @@
 ---
 name: product-icp-intelligence
-description: 'Define, audit, or update the canonical ICP and product truth for one offer independently of any target account. Use when formalizing Astraforge or another offer: problem and anti-problem, outcomes, ICP and anti-ICP, personas, capabilities, prerequisites, hard gates, use-case families, proof, alternatives, pricing status, pilot pattern, unknowns, and product evidence. Do not research a named company or decide whether a specific account is a fit.'
+description: |-
+  Use when the product owner needs a versioned offer profile independent of accounts.
+  - Formalize intended outcomes, ICP and exclusions.
+  - Distinguish proven capabilities from unsupported claims.
+  Exclude rating a named account or inferring its needs.
 ---
 
 # Product ICP Intelligence
@@ -58,3 +62,7 @@ Never:
 - merge all offers into a monolithic catalog document.
 
 Fail the update if the ICP is only firmographic, the anti-ICP is missing, a hard gate is only a score, capabilities lack evidence status, or product claims become stronger without stronger sources.
+
+## Decision check
+
+When a portfolio extension could inflate the core product promise, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

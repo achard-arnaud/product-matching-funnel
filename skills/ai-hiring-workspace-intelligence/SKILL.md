@@ -1,6 +1,10 @@
 ---
 name: ai-hiring-workspace-intelligence
-description: Interpréter un corpus daté et dédupliqué d’offres d’emploi, pages carrières et signaux de recrutement pour inférer l’équipe, le delivery, la gouvernance, la plateforme, l’adoption, la maturité et le sourcing IA. Utiliser cette skill pour analyser le modèle opératoire visible par le recrutement ou pour la passe hiring d’un diagnostic de stratégie IA.
+description: |-
+  Use when a hiring corpus can clarify how an AI team operates.
+  - Deduplicate reopened jobs and identify role families.
+  - Contrast platform hiring with adoption roles.
+  Exclude filled-headcount estimates and claims of live deployment.
 ---
 
 # AI Hiring Workspace Intelligence
@@ -48,3 +52,7 @@ Croiser les résultats avec dirigeants, partenariats, architecture annoncée et 
 Alimenter `artifacts/04_hiring_workspace_intelligence.md` avec : corpus et biais, motifs récurrents, modèle d’équipe et de collaboration, delivery/run, technologie, gouvernance, adoption, sourcing, maturité probable, contre-signaux et confiance.
 
 Ne pas livrer une liste d’offres. Ne jamais présenter une offre ouverte comme une capacité acquise.
+
+## Decision check
+
+When a vacancy appears in multiple locations or periods, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

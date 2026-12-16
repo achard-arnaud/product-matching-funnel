@@ -1,0 +1,4 @@
+interface:
+  display_name: LinkedIn — compare drafts
+  short_description: Evaluate two drafts for the same audience
+  default_prompt: Use $linkedin-review to compare accuracy, permission and cognitive effort.

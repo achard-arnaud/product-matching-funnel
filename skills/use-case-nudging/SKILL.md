@@ -1,6 +1,10 @@
 ---
 name: use-case-nudging
-description: Generate reviewable productivization, dependency-upsell, or cross-sell-package hypotheses from one company's existing use-case inventory and recorded feedback only. Use after use cases have been inventoried. Do not read ICB, sector rollups, enterprise demand profiles, product catalog, product fit, or infer initial account qualification.
+description: |-
+  Use when an existing use case register and its feedback support a reviewable hypothesis.
+  - Explore reusable assets and dependency-led expansion.
+  - Specify a falsifier before proposing a package.
+  Exclude sector rollups, product catalogs, account qualification and fit data.
 ---
 
 # Use-Case Nudging
@@ -47,3 +51,7 @@ Bundle two or more use cases already catalogued for the company. Build the story
 ## Boundaries
 
 A nudge is not a product-fit decision and must never emit `PURSUE`, `VALIDATE`, product score, ICB rationale, or offer recommendation.
+
+## Decision check
+
+When a successful local workflow suggests a neighboring use, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

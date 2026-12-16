@@ -27,3 +27,7 @@
 ## Migration de navigation
 
 La coque cible cohabite d'abord avec les panneaux legacy derrière des routes stables. Les anciens boutons deviennent des redirects/toggles instrumentés ; ils ne sont supprimés qu'après parité E2E et absence d'usage sur une fenêtre décidée.
+
+## Projection candidate — sans changement de routes
+
+[Parcours, six rôles et audit du design system](../PRD_marketplace.md). Décision de réalisation suivie dans #91.

@@ -1,0 +1,4 @@
+interface:
+  display_name: LinkedIn — continue a conversation
+  short_description: Draft a reply or assess a justified follow-up
+  default_prompt: Use $linkedin-dialogue to answer the latest correction in context.

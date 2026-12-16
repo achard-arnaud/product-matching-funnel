@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Run a complete AI strategy diagnostic across governance, hiring and sourcing",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepare a board assessment of AI maturity combining all public research lanes",
+    "should_trigger": true
+  },
+  {
+    "query": "Reconcile corporate AI ambitions, organization, staffing and delivery evidence",
+    "should_trigger": true
+  },
+  {
+    "query": "Coordinate a full AI due diligence study from intake to executive synthesis",
+    "should_trigger": true
+  },
+  {
+    "query": "Challenge a public AI maturity narrative using four independent research passes",
+    "should_trigger": true
+  },
+  {
+    "query": "Assemble a company-wide AI strategy note spanning investment to execution",
+    "should_trigger": true
+  },
+  {
+    "query": "Plan and deliver an integrated AI strategy assessment including decision rights and sourcing",
+    "should_trigger": true
+  },
+  {
+    "query": "Explain where the combined AI strategy evidence is inconsistent",
+    "should_trigger": true
+  },
+  {
+    "query": "Build a complete enterprise AI trajectory using public governance and workforce sources",
+    "should_trigger": true
+  },
+  {
+    "query": "Diagnose AI execution maturity across strategy, leadership, recruiting and news",
+    "should_trigger": true
+  },
+  {
+    "query": "Analyze these AI vacancy histories for signs of an in-house team",
+    "should_trigger": false
+  },
+  {
+    "query": "Separate reopened ML roles from net new demand for staff",
+    "should_trigger": false
+  },
+  {
+    "query": "Reconstruct the timeline of AI launch announcements and deployments",
+    "should_trigger": false
+  },
+  {
+    "query": "What does this partnership announcement actually say about outsourcing?",
+    "should_trigger": false
+  },
+  {
+    "query": "For Sarah-Pro, compare three market-entry options and give an evidence-led decision",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepare a Sarah-Pro country opportunity brief with assumptions and alternatives",
+    "should_trigger": false
+  },
+  {
+    "query": "Trace funded business priorities from annual reports",
+    "should_trigger": false
+  },
+  {
+    "query": "Is the AI initiative tied to a documented corporate transformation?",
+    "should_trigger": false
+  },
+  {
+    "query": "Analyse la stratégie, l’organisation, les recrutements et le newsflow d’ISAGRI pour identifier ses gaps.",
+    "should_trigger": false
+  },
+  {
+    "query": "Qui décide réellement de l’IA chez ce prospect et quels signaux montrent une urgence ?",
+    "should_trigger": false
+  }
+]

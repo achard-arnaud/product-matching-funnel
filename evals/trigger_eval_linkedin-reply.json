@@ -1,0 +1,82 @@
+[
+  {
+    "query": "LinkedIn — Prépare trois commentaires initiaux",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Propose un premier commentaire public",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Quel angle choisir pour intervenir sous ce post ?",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Rédige ma première contribution",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Donne trois réactions au post fourni",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Commente la publication sans pitch",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Écris une question sous cette publication initiale",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Décline ce premier commentaire en trois tons",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Réagis publiquement à cet article pour la première fois",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Propose une première observation utile sous ce post",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Classe les fils reçus",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Déduplique ces demandes",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Distingue intérêt et intention",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Réponds au dernier message",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Faut-il relancer après ce silence ?",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Prépare une clôture après ce refus",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Vérifie si ce guide est partageable",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Contrôle le droit de diffuser cette fiche",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Départage ces deux brouillons",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Compare ces deux réponses avant publication",
+    "should_trigger": false
+  }
+]

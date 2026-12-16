@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Analyze these AI vacancy histories for signs of an in-house team",
+    "should_trigger": true
+  },
+  {
+    "query": "Separate reopened ML roles from net new demand for staff",
+    "should_trigger": true
+  },
+  {
+    "query": "Do these job ads suggest a platform team or local delivery squads?",
+    "should_trigger": true
+  },
+  {
+    "query": "Determine which skills recur across the engineering postings",
+    "should_trigger": true
+  },
+  {
+    "query": "Compare requirements for AI control and model deployment in this hiring sample",
+    "should_trigger": true
+  },
+  {
+    "query": "Evaluate whether this AI role signals replacement or a planned expansion",
+    "should_trigger": true
+  },
+  {
+    "query": "Identify shared-service hiring across these locations",
+    "should_trigger": true
+  },
+  {
+    "query": "Check which vendor technologies the job descriptions actually mention",
+    "should_trigger": true
+  },
+  {
+    "query": "Date the shift from experimentation to operations in this recruiting corpus",
+    "should_trigger": true
+  },
+  {
+    "query": "Which operating-model hypotheses survive removing duplicated job listings?",
+    "should_trigger": true
+  },
+  {
+    "query": "Reconstruct the timeline of AI launch announcements and deployments",
+    "should_trigger": false
+  },
+  {
+    "query": "What does this partnership announcement actually say about outsourcing?",
+    "should_trigger": false
+  },
+  {
+    "query": "Adapt my CV to this job posting",
+    "should_trigger": false
+  },
+  {
+    "query": "Check which requirements my own employment record supports",
+    "should_trigger": false
+  },
+  {
+    "query": "For Sarah-Pro, compare three market-entry options and give an evidence-led decision",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepare a Sarah-Pro country opportunity brief with assumptions and alternatives",
+    "should_trigger": false
+  },
+  {
+    "query": "Trace funded business priorities from annual reports",
+    "should_trigger": false
+  },
+  {
+    "query": "Is the AI initiative tied to a documented corporate transformation?",
+    "should_trigger": false
+  },
+  {
+    "query": "Analyse la stratégie, l’organisation, les recrutements et le newsflow d’ISAGRI pour identifier ses gaps.",
+    "should_trigger": false
+  },
+  {
+    "query": "Qui décide réellement de l’IA chez ce prospect et quels signaux montrent une urgence ?",
+    "should_trigger": false
+  }
+]

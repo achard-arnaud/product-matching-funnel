@@ -1,0 +1,4 @@
+interface:
+  display_name: LinkedIn — inbound triage
+  short_description: Classify supplied conversations without drafting
+  default_prompt: Use $linkedin-triage to separate a courtesy reply from a concrete problem.

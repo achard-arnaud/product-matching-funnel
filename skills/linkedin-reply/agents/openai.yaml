@@ -1,0 +1,4 @@
+interface:
+  display_name: LinkedIn — first comment
+  short_description: Draft initial comments on a supplied post
+  default_prompt: Use $linkedin-reply to suggest three distinct angles on one concrete detail.

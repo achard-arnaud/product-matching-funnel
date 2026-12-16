@@ -1,6 +1,10 @@
 ---
 name: engagement-pilot-design
-description: Turn a validated product-fit result into a bounded commercial engagement hypothesis. Use when a matching artifact already exists and the user wants a pilot, proof of value, discovery agenda, sponsor or terrain engagement, measurable success criteria, baseline, guardrails, stop or scale criteria, economic hypothesis, or evidence-based contact angle. Do not research the company, define the product ICP, or decide product fit from scratch.
+description: |-
+  Use when a valid matching decision supports a discovery agenda or trial.
+  - Specify a baseline and measurable success criteria.
+  - Define guardrails, sponsor responsibilities and stop rules.
+  Exclude initial qualification and promises of commercial results.
 ---
 
 # Engagement Pilot Design
@@ -35,3 +39,7 @@ Reject a pilot that measures only activity or token use, lacks a baseline plan, 
 Use the `Roadmap Acceleration Proof` only when Astraforge was selected by the matcher. Measure flow and quality together: cycle time, throughput, rework or accepted quality, supervision effort, incidents, and full AI cost.
 
 Use `python scripts/build_reach_hypotheses.py <study_dir>` to scaffold bounded reach records. Keep them blocked while priority claims, gap claims, product proof, or current-role validation are missing.
+
+## Decision check
+
+When the pilot could improve a proxy while harming the real workflow, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

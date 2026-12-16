@@ -1,6 +1,10 @@
 ---
 name: tech-leadership-org-intelligence
-description: Reconstituer l’organisation dirigeante, technologique, data, IA et produit d’un groupe multi-entités à partir de sources publiques, avec niveaux de preuve, organigramme analytique, système de décision, RACI hypothétique, fiches de personnes et cartographie d’influence. Utiliser cette skill pour une stratégie de compte, une due diligence, une candidature, une analyse de gouvernance ou la production d’une note DOCX vérifiée visuellement.
+description: |-
+  Use when public evidence must establish technology, data or AI governance.
+  - Reconstruct reporting lines across entities.
+  - Separate confirmed mandates from a hypothetical RACI.
+  Exclude ranking private contacts or equating title with authority.
 ---
 
 # Tech Leadership Org Intelligence
@@ -81,3 +85,7 @@ Les contrats de données sont dans `assets/templates/`. Le DOCX d’exemple est 
 - Ne pas promettre l’exhaustivité de « tous les directeurs » depuis des sources publiques.
 - Relier l’influence map à la décision ; ne pas produire un annuaire nominatif décoratif.
 - Conserver les inconnues susceptibles de modifier l’approche.
+
+## Decision check
+
+When two sources disagree on a current mandate, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

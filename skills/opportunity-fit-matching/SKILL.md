@@ -1,6 +1,10 @@
 ---
 name: opportunity-fit-matching
-description: Match an already-qualified enterprise demand profile against one or more versioned product profiles. Use when the user asks which offer fits a company, whether Astraforge is appropriate, how strong product fit is, which hard gates block a deal, how candidate offers compare, or whether to pursue, validate, nurture, or disqualify. Do not conduct fresh company research, redefine product truth, or design the final pilot.
+description: |-
+  Use when a qualified demand profile and product snapshots are ready to compare.
+  - Test hard gates before rating alternatives.
+  - Explain a rejection, a missing prerequisite or no fit.
+  Exclude reconstructing demand and ranking individual contacts.
 ---
 
 # Opportunity Fit Matching
@@ -43,3 +47,7 @@ Read [gates.md](references/gates.md) before eligibility decisions, [scoring.md](
 - Keep the top-level decision identical to the selected match decision and calculate scores with the canonical weights.
 - Do not prefer the most sophisticated offer by default.
 - Do not perform fresh research or detailed pilot design.
+
+## Decision check
+
+When a high score conflicts with one decisive gate, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

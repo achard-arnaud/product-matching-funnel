@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Adapt my CV to this job posting",
+    "should_trigger": true
+  },
+  {
+    "query": "Check which requirements my own employment record supports",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepare a candidate interview brief using the supplied role and CV",
+    "should_trigger": true
+  },
+  {
+    "query": "Draft my reply to a recruiter about this vacancy",
+    "should_trigger": true
+  },
+  {
+    "query": "Build a first 90 days plan for my upcoming job interview",
+    "should_trigger": true
+  },
+  {
+    "query": "Which candidate achievements should I cite for this position?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review a cover letter against my verified career history",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepare an interview answer about this role’s delivery expectations",
+    "should_trigger": true
+  },
+  {
+    "query": "Compare my profile with these job requirements without inventing experience",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepare a portfolio for my application to this employer",
+    "should_trigger": true
+  },
+  {
+    "query": "Analyze these AI vacancy histories for signs of an in-house team",
+    "should_trigger": false
+  },
+  {
+    "query": "Separate reopened ML roles from net new demand for staff",
+    "should_trigger": false
+  },
+  {
+    "query": "Run a complete AI strategy diagnostic across governance, hiring and sourcing",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepare a board assessment of AI maturity combining all public research lanes",
+    "should_trigger": false
+  },
+  {
+    "query": "For Sarah-Pro, compare three market-entry options and give an evidence-led decision",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepare a Sarah-Pro country opportunity brief with assumptions and alternatives",
+    "should_trigger": false
+  },
+  {
+    "query": "Analyse la stratégie, l’organisation, les recrutements et le newsflow d’ISAGRI pour identifier ses gaps.",
+    "should_trigger": false
+  },
+  {
+    "query": "Qui décide réellement de l’IA chez ce prospect et quels signaux montrent une urgence ?",
+    "should_trigger": false
+  },
+  {
+    "query": "Décompose ce use case de traitement de réclamations avec Porter et Ishikawa.",
+    "should_trigger": false
+  },
+  {
+    "query": "Analyse les étapes amont et aval autour de UC-14 et ses points de contrôle.",
+    "should_trigger": false
+  }
+]

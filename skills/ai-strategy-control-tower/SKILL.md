@@ -1,6 +1,10 @@
 ---
 name: ai-strategy-control-tower
-description: Orchestrer une recherche publique approfondie sur la stratégie IA réelle d’une entreprise, depuis la trajectoire corporate jusqu’à la gouvernance, au modèle opératoire, à la maturité et aux choix faire, acheter ou s’allier. Utiliser cette skill pour un diagnostic complet, une note de direction, une due diligence stratégique ou la coordination des skills corporate, leadership, recrutement et newsflow.
+description: |-
+  Use when an explicit AI strategy or maturity assessment spans several research lanes.
+  - Reconcile strategy, operating model and governance.
+  - Brief executives on maturity and sourcing trade-offs.
+  Exclude generic gap reviews without an AI mandate, single-lane analysis and offer matching.
 ---
 
 # AI Strategy Control Tower
@@ -57,3 +61,7 @@ Avant livraison, vérifier que les trois conclusions les plus importantes :
 - résistent à une lecture contradictoire ;
 - indiquent portée, fraîcheur et confiance ;
 - n’assimilent ni communication à exécution, ni recrutement à capacité acquise, ni partenariat à déploiement.
+
+## Decision check
+
+When individual research lanes disagree on maturity, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

@@ -1,6 +1,10 @@
 ---
 name: network-account-screening
-description: Prioritize companies in a private contact network for research using access coverage, seniority signals, AI and data proximity, delivery proximity, role diversity, and classification readiness. Use for theoretical network ICP tiers, research queues, or deciding which accounts to investigate first. Do not claim demonstrated demand, product fit, maturity, budget, urgency, or authority from this screening score.
+description: |-
+  Use when known accounts need a research priority based on accessible roles.
+  - Assess role diversity and delivery proximity.
+  - Assign a network tier and explain ties.
+  Exclude treating access as company demand or selecting an offer.
 ---
 
 # Network Account Screening
@@ -27,3 +31,7 @@ python scripts/screen_network_accounts.py
 ```
 
 Write `data/private/network/account_screening.jsonl`.
+
+## Decision check
+
+When a high tier seems to predict buying intent, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

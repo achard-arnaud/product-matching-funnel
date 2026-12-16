@@ -1,6 +1,10 @@
 ---
 name: corporate-ai-strategy-intelligence
-description: Reconstituer la trajectoire corporate d’une entreprise avant d’interpréter ses signaux IA, puis relier priorités financées, moteurs économiques, transformations, capacités requises et preuves d’exécution au rôle réel de l’IA. Utiliser cette skill pour une analyse stratégique, une due diligence ou la passe corporate d’un diagnostic IA complet.
+description: |-
+  Use when a corporate trajectory must be established before interpreting AI claims.
+  - Trace investments to business priorities.
+  - Distinguish strategic commitments from executive rhetoric.
+  Exclude single news items and full multi-lane orchestration.
 ---
 
 # Corporate AI Strategy Intelligence
@@ -57,3 +61,7 @@ Alimenter `artifacts/02_corporate_strategy.md` et transmettre aux autres passes 
 - les preuves discriminantes attendues dans leadership, recrutements et newsflow.
 
 Ne proposer qu’une hypothèse préliminaire de maturité : la confirmer avec les preuves d’organisation et de delivery.
+
+## Decision check
+
+When a strategic goal is presented as a funded initiative, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

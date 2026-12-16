@@ -1,4 +1,4 @@
 interface:
-  display_name: "Sector Intelligence Consolidation"
-  short_description: "Consolide les diagnostics par secteur ICB"
-  default_prompt: "Use $sector-intelligence-consolidation to consolidate at least three current company studies in one ICB sector."
+  display_name: Sector evidence synthesis
+  short_description: Summarize comparable studies in one ICB sector
+  default_prompt: Use $sector-intelligence-consolidation to compare repeated capability gaps and conflicting evidence.

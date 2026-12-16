@@ -1,6 +1,10 @@
 ---
 name: sector-intelligence-consolidation
-description: Consolidate evidence from multiple current company studies in one ICB sector into recurring strategic priorities, capability gaps, maturity patterns, training themes, use cases by line of business, contradictions, dependencies and unknowns. Use only when at least three sufficiently complete account studies share a defensible ICB sector. Do not generalize from contact counts, stale studies, mixed sectors, repeated unsupported hypotheses, or use the sector rollup as a nudging input.
+description: |-
+  Use when at least three current, sufficiently complete studies share a defensible sector.
+  - Compare repeated capability gaps and conflicting evidence.
+  - Summarize maturity and training themes by activity.
+  Exclude single-account proof and feeding sector claims to nudging.
 ---
 
 # Sector Intelligence Consolidation
@@ -28,3 +32,7 @@ Write `data/private/sector_rollups/ICB-<sector>.yaml`. Do not publish person-lev
 ## Boundary with nudging
 
 Sector consolidation is useful for research, benchmarking and initial qualification context. It is **not** an allowed input to `use-case-nudging`. Nudging must remain based on one company’s own use-case inventory and embedded feedback only.
+
+## Decision check
+
+When a repeated finding could be a sampling artifact, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

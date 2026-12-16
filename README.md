@@ -1,5 +1,23 @@
 # AI Maturity Diagnostic & Enterprise Intelligence v0.9
 
+## Parcours de qualification — 16 décembre 2026
+
+Le [catalogue L&D](product_catalog/OFFER-LD-01_learning-adoption.yaml) recense 16 formations et 8 masterclasses en statut draft. Cinq compétences LinkedIn traitent les contenus fournis sans activer de connecteur. Le [routeur](skills/qualification-tunnel-router/references/routing-table.md) distingue tri, première contribution, dialogue, ressource et revue.
+
+Le [parcours en six étapes](docs/ADR-012-funnel.md) sépare réception, compte, demande, adéquation, cible et engagement. Le service privé relit les preuves et la version publiée avant un avis favorable. Le pilote dispose d'un journal de reprise et d'une projection de dépendances. Les intégrations Dot, Twenty et Pragma restent à tester sur une instance autorisée. Aucune campagne n'est activée.
+
+| Objectif | Entrée |
+|---|---|
+| Choisir un workflow ou attribuer les responsabilités | [ADR-013](docs/ADR-013-orchestration.md) |
+| Comprendre les critères métier | [PRD matching](docs/PRD_matching.md) |
+| Rejouer les quatre expériences | [Cas, commandes et résultats](docs/RECETTE_sprint.md) |
+| Réviser une compétence | [Audit](docs/AUDIT_funnel.md) · [Synchronisation](docs/SYNC_skills.md) |
+| Décider quoi déléguer au CRM | [Twenty](docs/twenty.md) · [Comparatif CRM](docs/crm.md) |
+| Préparer un futur client | [Parcours](docs/PRD_marketplace.md) · [Historique vérifié](docs/history.md) |
+
+Prévalidation locale en lecture seule sur un espace privé autorisé : `python -m app.fit_preflight ROOT WORKSPACE FIT_ID`. Côté HTTP, la même vérification est accessible sous `GET /api/v1/workspaces/{workspace_id}/fit-assessments/{id}/preflight`. Un résultat positif confirme l'actualité des entrées. La décision et les droits de contact restent séparés.
+
+
 > **Supersession de navigation (ajouté 2026-09-17, post-Epic 12/13).** Les
 > sections « Control plane v0.6/v0.7 » ci-dessous (y compris le menu
 > `Demande · Offres · Qualification · Nudging · Suivi · Skills`) décrivent

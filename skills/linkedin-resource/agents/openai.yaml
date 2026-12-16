@@ -1,0 +1,4 @@
+interface:
+  display_name: LinkedIn — resource review
+  short_description: Verify a resource or an offer claim before sharing
+  default_prompt: Use $linkedin-resource to verify sharing rights and select a useful passage.

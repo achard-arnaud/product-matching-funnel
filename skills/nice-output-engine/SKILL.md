@@ -1,6 +1,10 @@
 ---
 name: nice-output-engine
-description: Render structured, decision-ready content into polished HTML, PDF, and page PNG artifacts with isolated design tokens, selectable templates, minimum typography and padding, page-contract checks, and automated visual QA. Use after a functional skill has completed the research and content model, for executive briefs, benchmarks, business notes, application packs, or a new reusable document template. Do not perform research, scoring, or business analysis.
+description: |-
+  Use when a completed content model needs a formatted output and visual checks.
+  - Produce a structured HTML or PDF brief.
+  - Check page images for clipping and legibility.
+  Exclude new research, changing claims and generating evidence.
 ---
 
 # Nice Output Engine
@@ -49,3 +53,7 @@ Registered families:
 ## Add templates progressively
 
 Register every template in `templates/manifest.json` with its page range, orientation, input family, and intended use. Reuse `templates/universal-document.html.j2` for new narrative families before creating another renderer. Add one representative example and test the minimum and maximum page contracts. Do not duplicate business logic inside templates.
+
+## Decision check
+
+When a page contract cannot accommodate all requested content, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

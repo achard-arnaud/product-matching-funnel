@@ -1,8 +1,7 @@
 interface:
-  display_name: Application Nice
-  short_description: Evidence-led job applications for two personas
-  default_prompt: Use $application-nice to analyse this opportunity and prepare the
-    right persona-specific application pack.
+  display_name: Job application preparation
+  short_description: Tailor an application to one verified candidate
+  default_prompt: Use $application-nice to assess candidate fit against job requirements.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

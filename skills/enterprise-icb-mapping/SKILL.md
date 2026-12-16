@@ -1,6 +1,10 @@
 ---
 name: enterprise-icb-mapping
-description: Map canonical company records to the FTSE Russell Industry Classification Benchmark with explicit level, evidence, confidence, conflicts, and validation status. Use when companies need ICB industry, supersector, sector, or subsector candidates for segmentation and sector rollups. Do not classify from contact job titles, force unknown companies, or treat name-pattern candidates as validated ICB assignments.
+description: |-
+  Use when canonical company records require industry segmentation.
+  - Propose an ICB level from operating activities.
+  - Flag ambiguous subsidiaries or conflicting sector evidence.
+  Exclude classifying a company from a contact title or assigning sales priority.
 ---
 
 # Enterprise ICB Mapping
@@ -35,3 +39,7 @@ python scripts/advanced_research.py "<entreprise> revenue business segments annu
 Do not use social/community results, retrieval relevance, contact titles, or inferred demand to validate ICB. The classification upgrade still requires dated evidence about the primary revenue-generating activity.
 
 Write `data/private/network/company_icb_mappings.jsonl`. Never use an ICB candidate as evidence of enterprise demand.
+
+## Decision check
+
+When group activity and subsidiary activity point to different sectors, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

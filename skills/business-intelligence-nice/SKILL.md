@@ -1,6 +1,10 @@
 ---
 name: business-intelligence-nice
-description: Produce evidence-grounded business intelligence for Sarah-Pro, from a decision question through corporate strategy, organization and power, hiring and capabilities, newsflow, enterprise demand, offer truth, benchmarking, fit, and pilot design. Use for company or market analysis, strategic intelligence, due diligence, benchmarks, business notes, decision briefs, transformation diagnostics, offer/ICP work, or executive recommendations. Keep functional analysis independent from visual rendering and use nice-output-engine only after the content and evidence contracts are complete.
+description: |-
+  Use when Sarah-Pro needs a decision brief spanning market or company analysis.
+  - Benchmark strategic options against stated criteria.
+  - Summarize evidence, trade-offs and decision triggers.
+  Exclude standalone rendering and writing canonical funnel records.
 ---
 
 # Business Intelligence Nice
@@ -70,3 +74,7 @@ Select the smallest useful output contract and invoke `$nice-output-engine` with
 - A failed blocker cannot be averaged away by a score.
 - The recommendation states what evidence would reverse it.
 - The final action is bounded, owned, measurable, and reversible where possible.
+
+## Decision check
+
+When a market opportunity competes with an existing delivery commitment, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

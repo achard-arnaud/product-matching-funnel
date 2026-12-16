@@ -1,0 +1,82 @@
+[
+  {
+    "query": "LinkedIn — Réponds au dernier message",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Faut-il relancer après ce silence ?",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Prépare une clôture après ce refus",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Reprends cet échange interrompu",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Intègre sa correction à ma réponse",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Continue le dialogue après son merci",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Réponds à la précision reçue hier",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Évalue une relance après deux semaines",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Accuse réception de son dernier retour",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Traite sa dernière objection dans la conversation",
+    "should_trigger": true
+  },
+  {
+    "query": "LinkedIn — Classe les fils reçus",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Déduplique ces demandes",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Distingue intérêt et intention",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Prépare trois commentaires initiaux",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Propose un premier commentaire public",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Quel angle choisir pour intervenir sous ce post ?",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Vérifie si ce guide est partageable",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Contrôle le droit de diffuser cette fiche",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Départage ces deux brouillons",
+    "should_trigger": false
+  },
+  {
+    "query": "LinkedIn — Compare ces deux réponses avant publication",
+    "should_trigger": false
+  }
+]
