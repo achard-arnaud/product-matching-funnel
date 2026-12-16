@@ -64,3 +64,7 @@ python scripts/advanced_research.py "<personne> <entreprise> <fonction>" --sourc
 3. if the combined evidence still cannot establish role currency or identity, require an approved primary source or human validation.
 
 Do **not** set a relationship to `current`, merge identities, infer authority, or mark outreach `ready` from a public-index result alone. Public discovery must not change company-product fit. The fallback exists to avoid losing useful research when the plugin is unavailable, not to bypass `LI-POL-*`.
+
+## Decision check
+
+When the most senior contact may lack relevant authority, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

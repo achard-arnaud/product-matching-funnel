@@ -62,3 +62,7 @@ Never:
 - merge all offers into a monolithic catalog document.
 
 Fail the update if the ICP is only firmographic, the anti-ICP is missing, a hard gate is only a score, capabilities lack evidence status, or product claims become stronger without stronger sources.
+
+## Decision check
+
+When a portfolio extension could inflate the core product promise, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

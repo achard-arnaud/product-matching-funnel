@@ -39,3 +39,7 @@ python scripts/advanced_research.py "<entreprise> revenue business segments annu
 Do not use social/community results, retrieval relevance, contact titles, or inferred demand to validate ICB. The classification upgrade still requires dated evidence about the primary revenue-generating activity.
 
 Write `data/private/network/company_icb_mappings.jsonl`. Never use an ICB candidate as evidence of enterprise demand.
+
+## Decision check
+
+When group activity and subsidiary activity point to different sectors, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

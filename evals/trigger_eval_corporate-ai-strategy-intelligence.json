@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Trace funded business priorities from annual reports",
+    "should_trigger": true
+  },
+  {
+    "query": "Is the AI initiative tied to a documented corporate transformation?",
+    "should_trigger": true
+  },
+  {
+    "query": "Map investment commitments to the capabilities management says it needs",
+    "should_trigger": true
+  },
+  {
+    "query": "Identify the business drivers behind the announced AI roadmap",
+    "should_trigger": true
+  },
+  {
+    "query": "Separate funded transformation from strategic language in investor materials",
+    "should_trigger": true
+  },
+  {
+    "query": "Reconstruct the company’s strategic trajectory before interpreting AI claims",
+    "should_trigger": true
+  },
+  {
+    "query": "Compare business priorities across two annual reporting periods",
+    "should_trigger": true
+  },
+  {
+    "query": "How does the capital allocation plan support the AI narrative?",
+    "should_trigger": true
+  },
+  {
+    "query": "Analyze the actual role of AI in this corporate plan",
+    "should_trigger": true
+  },
+  {
+    "query": "Map operational constraints in the annual report to stated transformation goals",
+    "should_trigger": true
+  },
+  {
+    "query": "Analyze these AI vacancy histories for signs of an in-house team",
+    "should_trigger": false
+  },
+  {
+    "query": "Separate reopened ML roles from net new demand for staff",
+    "should_trigger": false
+  },
+  {
+    "query": "Reconstruct the timeline of AI launch announcements and deployments",
+    "should_trigger": false
+  },
+  {
+    "query": "What does this partnership announcement actually say about outsourcing?",
+    "should_trigger": false
+  },
+  {
+    "query": "Adapt my CV to this job posting",
+    "should_trigger": false
+  },
+  {
+    "query": "Check which requirements my own employment record supports",
+    "should_trigger": false
+  },
+  {
+    "query": "For Sarah-Pro, compare three market-entry options and give an evidence-led decision",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepare a Sarah-Pro country opportunity brief with assumptions and alternatives",
+    "should_trigger": false
+  },
+  {
+    "query": "Le fit Astraforge est validé : construis le plus petit pilote prouvable.",
+    "should_trigger": false
+  },
+  {
+    "query": "À partir du match, prépare la baseline, les KPI, guardrails et critères stop/scale.",
+    "should_trigger": false
+  }
+]

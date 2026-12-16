@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Render this approved brief to PDF without modifying claims",
+    "should_trigger": true
+  },
+  {
+    "query": "Inspect the page images for clipped charts",
+    "should_trigger": true
+  },
+  {
+    "query": "Select a layout template for this finished content model",
+    "should_trigger": true
+  },
+  {
+    "query": "Produce HTML and page previews from the validated report",
+    "should_trigger": true
+  },
+  {
+    "query": "Check typography and spacing against the output contract",
+    "should_trigger": true
+  },
+  {
+    "query": "Diagnose a PDF overflow in the approved document",
+    "should_trigger": true
+  },
+  {
+    "query": "Which template supports the page limit for this final brief?",
+    "should_trigger": true
+  },
+  {
+    "query": "Run visual QA on the provided rendered report",
+    "should_trigger": true
+  },
+  {
+    "query": "Generate a print-ready brief from this completed JSON specification",
+    "should_trigger": true
+  },
+  {
+    "query": "Verify that the exported pages preserve all uncertainty labels",
+    "should_trigger": true
+  },
+  {
+    "query": "Run a complete AI strategy diagnostic across governance, hiring and sourcing",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepare a board assessment of AI maturity combining all public research lanes",
+    "should_trigger": false
+  },
+  {
+    "query": "Adapt my CV to this job posting",
+    "should_trigger": false
+  },
+  {
+    "query": "Check which requirements my own employment record supports",
+    "should_trigger": false
+  },
+  {
+    "query": "For Sarah-Pro, compare three market-entry options and give an evidence-led decision",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepare a Sarah-Pro country opportunity brief with assumptions and alternatives",
+    "should_trigger": false
+  },
+  {
+    "query": "Trace funded business priorities from annual reports",
+    "should_trigger": false
+  },
+  {
+    "query": "Is the AI initiative tied to a documented corporate transformation?",
+    "should_trigger": false
+  },
+  {
+    "query": "Analyse la stratégie, l’organisation, les recrutements et le newsflow d’ISAGRI pour identifier ses gaps.",
+    "should_trigger": false
+  },
+  {
+    "query": "Qui décide réellement de l’IA chez ce prospect et quels signaux montrent une urgence ?",
+    "should_trigger": false
+  }
+]

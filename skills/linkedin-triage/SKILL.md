@@ -22,3 +22,7 @@ Sortie privée : décision, motif observable, inconnue, prochaine action faculta
 Un post sans interaction → première contribution sur demande, jamais inbound.
 
 En cas d'ambiguïté uniquement, lire [les frontières](references/limits.md).
+
+## Decision check
+
+When a public reaction could trigger unnecessary account work, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

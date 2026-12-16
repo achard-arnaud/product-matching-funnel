@@ -74,3 +74,7 @@ Select the smallest useful output contract and invoke `$nice-output-engine` with
 - A failed blocker cannot be averaged away by a score.
 - The recommendation states what evidence would reverse it.
 - The final action is bounded, owned, measurable, and reversible where possible.
+
+## Decision check
+
+When a market opportunity competes with an existing delivery commitment, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

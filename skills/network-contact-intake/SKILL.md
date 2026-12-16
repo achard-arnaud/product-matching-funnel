@@ -44,3 +44,7 @@ Write under `data/private/`:
 Never copy names into public reports or treat the import date as proof that a role is current.
 
 The employer-scoped person key is transitional. A future verified LinkedIn URL or other provider identity is an external alias used by an explicit resolution/merge process; it never becomes `person_id` directly.
+
+## Decision check
+
+When two similar records might represent different relationships, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

@@ -111,3 +111,7 @@ Reject or block a reach target when:
 - a fit blocker/critical FAIL exists;
 - newsflow is used to manufacture product fit;
 - person-level private data is published into public/sector artifacts.
+
+## Decision check
+
+When a first conversation changes the expected route to the decision, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

@@ -31,3 +31,7 @@ python scripts/screen_network_accounts.py
 ```
 
 Write `data/private/network/account_screening.jsonl`.
+
+## Decision check
+
+When a high tier seems to predict buying intent, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

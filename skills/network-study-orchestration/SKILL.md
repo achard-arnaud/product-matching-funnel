@@ -37,3 +37,7 @@ python scripts/sync_study_queue.py --apply --limit 5
 ```
 
 Write `data/private/network/study_queue.yaml` and initialize studies through `scripts/init_study.py`.
+
+## Decision check
+
+When a contact update and a study refresh coincide, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

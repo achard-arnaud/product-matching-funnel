@@ -1,0 +1,82 @@
+[
+  {
+    "query": "For Sarah-Pro, compare three market-entry options and give an evidence-led decision",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepare a Sarah-Pro country opportunity brief with assumptions and alternatives",
+    "should_trigger": true
+  },
+  {
+    "query": "Help Sarah-Pro choose a training distribution strategy using market evidence",
+    "should_trigger": true
+  },
+  {
+    "query": "Build a decision memo comparing competitors for Sarah-Pro",
+    "should_trigger": true
+  },
+  {
+    "query": "For Sarah-Pro, evaluate the case for a regional training partnership",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn market research into an investment decision brief for Sarah-Pro",
+    "should_trigger": true
+  },
+  {
+    "query": "For Sarah-Pro, compare sectors for an adult-learning launch",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepare Sarah-Pro’s go-or-defer note for a new market",
+    "should_trigger": true
+  },
+  {
+    "query": "What market evidence could change Sarah-Pro’s expansion decision?",
+    "should_trigger": true
+  },
+  {
+    "query": "Compare two channel strategies for Sarah-Pro with confidence limits",
+    "should_trigger": true
+  },
+  {
+    "query": "Run a complete AI strategy diagnostic across governance, hiring and sourcing",
+    "should_trigger": false
+  },
+  {
+    "query": "Prepare a board assessment of AI maturity combining all public research lanes",
+    "should_trigger": false
+  },
+  {
+    "query": "Adapt my CV to this job posting",
+    "should_trigger": false
+  },
+  {
+    "query": "Check which requirements my own employment record supports",
+    "should_trigger": false
+  },
+  {
+    "query": "Trace funded business priorities from annual reports",
+    "should_trigger": false
+  },
+  {
+    "query": "Is the AI initiative tied to a documented corporate transformation?",
+    "should_trigger": false
+  },
+  {
+    "query": "Le fit Astraforge est validé : construis le plus petit pilote prouvable.",
+    "should_trigger": false
+  },
+  {
+    "query": "À partir du match, prépare la baseline, les KPI, guardrails et critères stop/scale.",
+    "should_trigger": false
+  },
+  {
+    "query": "Analyse la stratégie, l’organisation, les recrutements et le newsflow d’ISAGRI pour identifier ses gaps.",
+    "should_trigger": false
+  },
+  {
+    "query": "Qui décide réellement de l’IA chez ce prospect et quels signaux montrent une urgence ?",
+    "should_trigger": false
+  }
+]

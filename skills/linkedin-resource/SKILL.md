@@ -22,3 +22,7 @@ Demande de guide → une référence vérifiée avec le passage utile.
 Catalogue draft ou droit inconnu → aucun lien commercial ni promesse.
 
 En cas d'ambiguïté uniquement, lire [les frontières](references/limits.md).
+
+## Decision check
+
+When a requested resource sits near a commercial offer, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

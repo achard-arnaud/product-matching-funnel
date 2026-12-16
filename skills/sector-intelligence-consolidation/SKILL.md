@@ -32,3 +32,7 @@ Write `data/private/sector_rollups/ICB-<sector>.yaml`. Do not publish person-lev
 ## Boundary with nudging
 
 Sector consolidation is useful for research, benchmarking and initial qualification context. It is **not** an allowed input to `use-case-nudging`. Nudging must remain based on one company’s own use-case inventory and embedded feedback only.
+
+## Decision check
+
+When a repeated finding could be a sampling artifact, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

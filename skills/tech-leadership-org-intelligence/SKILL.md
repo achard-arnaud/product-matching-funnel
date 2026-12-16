@@ -85,3 +85,7 @@ Les contrats de données sont dans `assets/templates/`. Le DOCX d’exemple est 
 - Ne pas promettre l’exhaustivité de « tous les directeurs » depuis des sources publiques.
 - Relier l’influence map à la décision ; ne pas produire un annuaire nominatif décoratif.
 - Conserver les inconnues susceptibles de modifier l’approche.
+
+## Decision check
+
+When two sources disagree on a current mandate, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

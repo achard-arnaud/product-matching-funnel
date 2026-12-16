@@ -51,3 +51,7 @@ Bundle two or more use cases already catalogued for the company. Build the story
 ## Boundaries
 
 A nudge is not a product-fit decision and must never emit `PURSUE`, `VALIDATE`, product score, ICB rationale, or offer recommendation.
+
+## Decision check
+
+When a successful local workflow suggests a neighboring use, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

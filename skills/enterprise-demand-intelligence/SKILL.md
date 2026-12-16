@@ -78,3 +78,7 @@ Never:
 - emit `recommended_offer`, `offer_score`, or `astraforge_fit`.
 
 Fail the run if marketing language substitutes for operating evidence, a title proves decision power, one job posting proves mature capability, dates are conflated, gaps lack support, or product language enters the demand profile.
+
+## Decision check
+
+When a proposed gap might reflect catalog influence, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.

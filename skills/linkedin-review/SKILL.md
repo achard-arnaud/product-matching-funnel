@@ -22,3 +22,7 @@ Deux formulations exactes → préférer une question facultative à deux injonc
 Deux promesses sans source → rejeter les deux.
 
 En cas d'ambiguïté uniquement, lire [les frontières](references/limits.md).
+
+## Decision check
+
+When both drafts appear persuasive but trade off autonomy and clarity, read the [worked decision and counterexample](references/decision-case.md). Apply the existing input restrictions first. If decisive evidence is missing, record the uncertainty and the smallest check that could resolve it.
