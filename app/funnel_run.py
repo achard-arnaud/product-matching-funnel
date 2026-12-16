@@ -85,3 +85,16 @@ def rewind(root, context, projection, source, *, event):
             raise ValueError("reload projection and retry invalidation with a fresh event")
         result[pair] = status
     return graph, result
+
+
+def review_dispatch(root, authorized_scope, requested_scope, *, now, refused, permission, enabled=False):
+    """Adapter boundary. Only server configuration opts in to assisted drafting.
+
+    Authorize the tuple independently of the submitted identifiers. Never use
+    a request flag as configuration. Read-only preflight stays available.
+    """
+    if enabled is not True:
+        return None
+    if tuple(requested_scope) != tuple(authorized_scope):
+        raise PermissionError("review scope mismatch")
+    return draft(root, authorized_scope, now=now, refused=refused, permission=permission)
